@@ -1,0 +1,181 @@
+﻿Descrição;Valor;Data;Categoria;Status;Forma de pagamento;Recorrência
+Aluguel;1100,0;10/01/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/01/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/01/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/01/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/01/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/01/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/01/2026;Educação;Pago;Pix;Mensal
+Supermercado;461,83;03/01/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;320,43;17/01/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;107,52;09/01/2026;Transporte;Pago;Pix;Única
+Combustível;168,0;14/01/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;72,24;11/01/2026;Saúde;Pago;Pix;Única
+Lanches;98,56;13/01/2026;Alimentação;Pago;Pix;Única
+Cinema;67,2;07/01/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;201,6;06/01/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/02/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/02/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/02/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/02/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/02/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/02/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/02/2026;Educação;Pago;Pix;Mensal
+Supermercado;391,73;03/02/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;271,8;17/02/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;91,2;09/02/2026;Transporte;Pago;Pix;Única
+Combustível;142,5;14/02/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;61,27;11/02/2026;Saúde;Pago;Pix;Única
+Lanches;83,6;13/02/2026;Alimentação;Pago;Pix;Única
+Cinema;57,0;07/02/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;171,0;06/02/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/03/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/03/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/03/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/03/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/03/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/03/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/03/2026;Educação;Pago;Pix;Mensal
+Supermercado;428,84;03/03/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;297,54;17/03/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;99,84;09/03/2026;Transporte;Pago;Pix;Única
+Combustível;156,0;14/03/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;67,08;11/03/2026;Saúde;Pago;Pix;Única
+Lanches;91,52;13/03/2026;Alimentação;Pago;Pix;Única
+Cinema;62,4;07/03/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;187,2;06/03/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/04/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/04/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/04/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/04/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/04/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/04/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/04/2026;Educação;Pago;Pix;Mensal
+Supermercado;404,1;03/04/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;280,38;17/04/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;94,08;09/04/2026;Transporte;Pago;Pix;Única
+Combustível;147,0;14/04/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;63,21;11/04/2026;Saúde;Pago;Pix;Única
+Lanches;86,24;13/04/2026;Alimentação;Pago;Pix;Única
+Cinema;58,8;07/04/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;176,4;06/04/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/05/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/05/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/05/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/05/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/05/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/05/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/05/2026;Educação;Pago;Pix;Mensal
+Supermercado;441,21;03/05/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;306,13;17/05/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;102,72;09/05/2026;Transporte;Pago;Pix;Única
+Combustível;160,5;14/05/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;69,02;11/05/2026;Saúde;Pago;Pix;Única
+Lanches;94,16;13/05/2026;Alimentação;Pago;Pix;Única
+Cinema;64,2;07/05/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;192,6;06/05/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/06/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/06/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/06/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/06/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/06/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/06/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/06/2026;Educação;Pago;Pix;Mensal
+Supermercado;474,2;03/06/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;329,01;17/06/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;110,4;09/06/2026;Transporte;Pago;Pix;Única
+Combustível;172,5;14/06/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;74,17;11/06/2026;Saúde;Pago;Pix;Única
+Lanches;101,2;13/06/2026;Alimentação;Pago;Pix;Única
+Cinema;69,0;07/06/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;207,0;06/06/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/07/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/07/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/07/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/07/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/07/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/07/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/07/2026;Educação;Pago;Pix;Mensal
+Supermercado;432,97;03/07/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;300,41;17/07/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;100,8;09/07/2026;Transporte;Pago;Pix;Única
+Combustível;157,5;14/07/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;67,73;11/07/2026;Saúde;Pago;Pix;Única
+Lanches;92,4;13/07/2026;Alimentação;Pago;Pix;Única
+Cinema;63,0;07/07/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;189,0;06/07/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/08/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/08/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/08/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/08/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/08/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/08/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/08/2026;Educação;Pago;Pix;Mensal
+Supermercado;399,98;03/08/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;277,52;17/08/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;93,12;09/08/2026;Transporte;Pago;Pix;Única
+Combustível;145,5;14/08/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;62,56;11/08/2026;Saúde;Pago;Pix;Única
+Lanches;85,36;13/08/2026;Alimentação;Pago;Pix;Única
+Cinema;58,2;07/08/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;174,6;06/08/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/09/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/09/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/09/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/09/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/09/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/09/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/09/2026;Educação;Pago;Pix;Mensal
+Supermercado;453,59;03/09/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;314,71;17/09/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;105,6;09/09/2026;Transporte;Pago;Pix;Única
+Combustível;165,0;14/09/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;70,95;11/09/2026;Saúde;Pago;Pix;Única
+Lanches;96,8;13/09/2026;Alimentação;Pago;Pix;Única
+Cinema;66,0;07/09/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;198,0;06/09/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/10/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/10/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/10/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/10/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/10/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/10/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/10/2026;Educação;Pago;Pix;Mensal
+Supermercado;379,36;03/10/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;263,21;17/10/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;88,32;09/10/2026;Transporte;Pago;Pix;Única
+Combustível;138,0;14/10/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;59,34;11/10/2026;Saúde;Pago;Pix;Única
+Lanches;80,96;13/10/2026;Alimentação;Pago;Pix;Única
+Cinema;55,2;07/10/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;165,6;06/10/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/11/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/11/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/11/2026;Moradia;Pago;Débito automático;Mensal
+Água;72,3;18/11/2026;Moradia;Pago;Boleto;Mensal
+Plano de celular;59,99;08/11/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Streaming;39,9;22/11/2026;Assinaturas;Pago;Cartão de crédito;Mensal
+Curso online;89,0;20/11/2026;Educação;Pago;Pix;Mensal
+Supermercado;424,72;03/11/2026;Alimentação;Pago;Cartão de débito;Única
+Supermercado;294,68;17/11/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;98,88;09/11/2026;Transporte;Pago;Pix;Única
+Combustível;154,5;14/11/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;66,44;11/11/2026;Saúde;Pago;Pix;Única
+Lanches;90,64;13/11/2026;Alimentação;Pago;Pix;Única
+Cinema;61,8;07/11/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;185,4;06/11/2026;Compras;Pago;Cartão de crédito;Única
+Aluguel;1100,0;10/12/2026;Moradia;Pago;Boleto;Mensal
+Energia elétrica;168,4;12/12/2026;Moradia;Pago;Boleto;Mensal
+Internet;99,9;15/12/2026;Moradia;Pendente;Débito automático;Mensal
+Água;72,3;18/12/2026;Moradia;Pendente;Boleto;Mensal
+Plano de celular;59,99;08/12/2026;Assinaturas;Pendente;Cartão de crédito;Mensal
+Streaming;39,9;22/12/2026;Assinaturas;Pendente;Cartão de crédito;Mensal
+Curso online;89,0;20/12/2026;Educação;Pendente;Pix;Mensal
+Supermercado;412,35;03/12/2026;Alimentação;Pago;Cartão de débito;Única
+Transporte por app;96,0;09/12/2026;Transporte;Pago;Pix;Única
+Combustível;150,0;14/12/2026;Transporte;Pago;Cartão de débito;Única
+Farmácia;64,5;11/12/2026;Saúde;Pago;Pix;Única
+Lanches;88,0;13/12/2026;Alimentação;Pago;Pix;Única
+Cinema;60,0;07/12/2026;Lazer;Pago;Cartão de crédito;Única
+Roupas;180,0;06/12/2026;Compras;Pago;Cartão de crédito;Única
+Presente de fim de ano;150,0;23/12/2026;Compras;Pendente;Pix;Única

@@ -1,0 +1,7 @@
+﻿Credor;Tipo;Valor original;Valor atual;Juros a.m.;Parcela;Qtd parcelas;Parcelas pagas;1º vencimento;Status
+Cartão Banco Alfa (fictício);Cartão de crédito;4200,0;;0,045;350,0;12;3;10/09/2026;Ativa
+Financeira Beta (fictícia);Empréstimo pessoal;6000,0;5200,0;0,032;420,0;24;5;20/07/2026;Ativa
+Loja Gama (fictícia);Crediário / loja;1200,0;;;100,0;12;6;05/06/2026;Ativa
+Cheque especial Banco Alfa;Cheque especial;850,0;850,0;0,079;;;;28/12/2026;Ativa
+Empréstimo do tio (fictício);Família ou amigos;1000,0;600,0;0,0;100,0;10;4;15/08/2026;Ativa
+Celular parcelado (fictício);Crediário / loja;1800,0;0;0,0;150,0;12;12;01/12/2025;Quitada

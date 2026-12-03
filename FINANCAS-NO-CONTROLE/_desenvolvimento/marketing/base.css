@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;color:#1F2A24;background:#F4F6F5;-webkit-font-smoothing:antialiased}
+.page{position:relative;overflow:hidden}
+.brand{font-weight:800;letter-spacing:-.01em;color:#0F3D2E}
+.tag{display:inline-block;background:#E7F5EC;color:#14724A;font-weight:700;border-radius:999px;padding:10px 22px;font-size:22px}
+h1{font-size:68px;line-height:1.04;letter-spacing:-.025em;color:#0F3D2E;font-weight:800}
+h2{font-size:52px;line-height:1.08;letter-spacing:-.02em;color:#0F3D2E;font-weight:800}
+p.lead{font-size:26px;line-height:1.45;color:#4D5B54}
+.shot{border-radius:18px;box-shadow:0 30px 60px -20px rgba(15,61,46,.35),0 0 0 1px rgba(15,61,46,.08);background:#fff;overflow:hidden}
+.shot img{display:block;width:100%}
+.laptop{border-radius:22px 22px 0 0;background:#1d2622;padding:18px 18px 0}
+.laptop .screen{border-radius:8px 8px 0 0;overflow:hidden;background:#fff}
+.base{height:22px;background:linear-gradient(#cfd6d2,#aab4af);border-radius:0 0 18px 18px;margin:0 -40px}
+.phone{background:#111;border-radius:54px;padding:16px;box-shadow:0 40px 70px -25px rgba(15,61,46,.5)}
+.phone .screen{border-radius:40px;overflow:hidden;background:#F4F6F5}
+.chk{display:flex;gap:14px;align-items:flex-start;font-size:25px;line-height:1.35;margin:14px 0}
+.chk b{flex:none;width:34px;height:34px;border-radius:50%;background:#14724A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px}
+.foot{position:absolute;bottom:28px;left:64px;right:64px;font-size:15px;color:#7A8A82;display:flex;justify-content:space-between}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border:1px solid #DDE3E0;border-radius:18px;padding:22px}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#E7F5EC;color:#14724A;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;margin-bottom:14px}
+.card h3{font-size:24px;color:#0F3D2E;margin-bottom:6px}
+.card p{font-size:18px;color:#5B6A63;line-height:1.4}

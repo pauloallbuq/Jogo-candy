@@ -1,0 +1,1457 @@
+﻿Cenário;Verificação;Esperado;Obtido na planilha;Resultado
+C1 Planilha vazia;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C1 Planilha vazia;Painel · Saldo atual;0,00;0,00;OK
+C1 Planilha vazia;Painel · Receitas do mês;0,00;0,00;OK
+C1 Planilha vazia;Painel · Despesas + parcelas do mês;0,00;0,00;OK
+C1 Planilha vazia;Painel · Disponível até o fim do mês;0,00;0,00;OK
+C1 Planilha vazia;Painel · Dívidas em aberto;0,00;0,00;OK
+C1 Planilha vazia;Painel · Já pago em dívidas;0,00;0,00;OK
+C1 Planilha vazia;Painel · Contas a vencer (qtd);0,00;0,00;OK
+C1 Planilha vazia;Painel · Renda comprometida;—;—;OK
+C1 Planilha vazia;Painel · Contas a vencer (R$);0,00;0,00;OK
+C1 Planilha vazia;Painel · Contas atrasadas (qtd);0,00;0,00;OK
+C1 Planilha vazia;Painel · Contas atrasadas (R$);0,00;0,00;OK
+C1 Planilha vazia;Painel · Mensagem sem alertas;começa com ✔;✔ Nada vencendo nos próximos dias. Tudo em dia!;OK
+C1 Planilha vazia;Relatórios · mês -11 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -11 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -10 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -9 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -8 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -7 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -6 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -5 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -4 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -3 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -2 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês -1 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · rec;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · des;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · par;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · saldo;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · pago;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · falta;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · mês +0 · metas;0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Moradia (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C1 Planilha vazia;Simulador · sem dívidas mostra '—';—;—;OK
+C1 Planilha vazia;Calendário · nº de dias com movimento;0,00;0,00;OK
+C1 Planilha vazia;Diagnóstico · renda total;0,00;0,00;OK
+C1 Planilha vazia;Diagnóstico · saídas;0,00;0,00;OK
+C1 Planilha vazia;Diagnóstico · saldo estimado;0,00;0,00;OK
+C1 Planilha vazia;Vazio · Diagnóstico indica 'Informe sua renda';começa com –;– Informe sua renda;OK
+C1 Planilha vazia;Vazio · Primeira sugestão orienta cadastrar receitas;menciona Receitas;•  Comece cadastrando suas receitas na aba Receitas (ou responda à pergunta de renda): o diagnóstico fica mais preciso.;OK
+C1 Planilha vazia;Vazio · Simulador pede cadastro;menciona Dívidas;Cadastre suas dívidas na aba Dívidas para ver a simulação.;OK
+C1 Planilha vazia;Vazio · Desafio em 0%;0,00;0,00;OK
+C1 Planilha vazia;Vazio · Renda comprometida mostra '—';—;—;OK
+C2 Demonstração completa;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C2 Demonstração completa;Painel · Saldo atual;1.980,75;1.980,75;OK
+C2 Demonstração completa;Painel · Receitas do mês;3.730,00;3.730,00;OK
+C2 Demonstração completa;Painel · Despesas + parcelas do mês;3.800,34;3.800,34;OK
+C2 Demonstração completa;Painel · Disponível até o fim do mês;779,66;779,66;OK
+C2 Demonstração completa;Painel · Dívidas em aberto;10.400,00;10.400,00;OK
+C2 Demonstração completa;Painel · Já pago em dívidas;5.950,00;5.950,00;OK
+C2 Demonstração completa;Painel · Contas a vencer (qtd);5,00;5,00;OK
+C2 Demonstração completa;Painel · Renda comprometida;1,02;1,02;OK
+C2 Demonstração completa;Painel · Contas a vencer (R$);781,20;781,20;OK
+C2 Demonstração completa;Painel · Contas atrasadas (qtd);3,00;3,00;OK
+C2 Demonstração completa;Painel · Contas atrasadas (R$);509,99;509,99;OK
+C2 Demonstração completa;Painel · Alerta 1 (conta);Loja Gama (fictícia);Loja Gama (fictícia);OK
+C2 Demonstração completa;Painel · Alerta 1 (vencimento);05/12/2026;05/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 1 (valor);100,00;100,00;OK
+C2 Demonstração completa;Painel · Alerta 2 (conta);Plano de celular;Plano de celular;OK
+C2 Demonstração completa;Painel · Alerta 2 (vencimento);08/12/2026;08/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 2 (valor);59,99;59,99;OK
+C2 Demonstração completa;Painel · Alerta 3 (conta);Cartão Banco Alfa (fictício);Cartão Banco Alfa (fictício);OK
+C2 Demonstração completa;Painel · Alerta 3 (vencimento);10/12/2026;10/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 3 (valor);350,00;350,00;OK
+C2 Demonstração completa;Painel · Alerta 4 (conta);Internet;Internet;OK
+C2 Demonstração completa;Painel · Alerta 4 (vencimento);15/12/2026;15/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 4 (valor);99,90;99,90;OK
+C2 Demonstração completa;Painel · Alerta 5 (conta);Empréstimo do tio (fictício);Empréstimo do tio (fictício);OK
+C2 Demonstração completa;Painel · Alerta 5 (vencimento);15/12/2026;15/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 5 (valor);100,00;100,00;OK
+C2 Demonstração completa;Painel · Alerta 6 (conta);Água;Água;OK
+C2 Demonstração completa;Painel · Alerta 6 (vencimento);18/12/2026;18/12/2026;OK
+C2 Demonstração completa;Painel · Alerta 6 (valor);72,30;72,30;OK
+C2 Demonstração completa;Dívida 1 · Falta pagar;3.150,00;3.150,00;OK
+C2 Demonstração completa;Dívida 1 · Já pago;1.050,00;1.050,00;OK
+C2 Demonstração completa;Dívida 1 · Próximo vencimento;10/12/2026;10/12/2026;OK
+C2 Demonstração completa;Dívida 1 · Código de situação;2,00;2,00;OK
+C2 Demonstração completa;Dívida 1 · Parcela no mês de referência;350,00;350,00;OK
+C2 Demonstração completa;Dívida 2 · Falta pagar;5.200,00;5.200,00;OK
+C2 Demonstração completa;Dívida 2 · Já pago;2.100,00;2.100,00;OK
+C2 Demonstração completa;Dívida 2 · Próximo vencimento;20/12/2026;20/12/2026;OK
+C2 Demonstração completa;Dívida 2 · Código de situação;3,00;3,00;OK
+C2 Demonstração completa;Dívida 2 · Parcela no mês de referência;420,00;420,00;OK
+C2 Demonstração completa;Dívida 3 · Falta pagar;600,00;600,00;OK
+C2 Demonstração completa;Dívida 3 · Já pago;600,00;600,00;OK
+C2 Demonstração completa;Dívida 3 · Próximo vencimento;05/12/2026;05/12/2026;OK
+C2 Demonstração completa;Dívida 3 · Código de situação;2,00;2,00;OK
+C2 Demonstração completa;Dívida 3 · Parcela no mês de referência;100,00;100,00;OK
+C2 Demonstração completa;Dívida 4 · Falta pagar;850,00;850,00;OK
+C2 Demonstração completa;Dívida 4 · Já pago;0,00;0,00;OK
+C2 Demonstração completa;Dívida 4 · Próximo vencimento;28/12/2026;28/12/2026;OK
+C2 Demonstração completa;Dívida 4 · Código de situação;4,00;4,00;OK
+C2 Demonstração completa;Dívida 4 · Parcela no mês de referência;0,00;0,00;OK
+C2 Demonstração completa;Dívida 5 · Falta pagar;600,00;600,00;OK
+C2 Demonstração completa;Dívida 5 · Já pago;400,00;400,00;OK
+C2 Demonstração completa;Dívida 5 · Próximo vencimento;15/12/2026;15/12/2026;OK
+C2 Demonstração completa;Dívida 5 · Código de situação;3,00;3,00;OK
+C2 Demonstração completa;Dívida 5 · Parcela no mês de referência;100,00;100,00;OK
+C2 Demonstração completa;Dívida 6 · Falta pagar;0,00;0,00;OK
+C2 Demonstração completa;Dívida 6 · Já pago;1.800,00;1.800,00;OK
+C2 Demonstração completa;Dívida 6 · Próximo vencimento;;;OK
+C2 Demonstração completa;Dívida 6 · Código de situação;1,00;1,00;OK
+C2 Demonstração completa;Dívida 6 · Parcela no mês de referência;0,00;0,00;OK
+C2 Demonstração completa;Relatórios · mês -11 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -11 · des;3.126,87;3.126,87;OK
+C2 Demonstração completa;Relatórios · mês -11 · par;150,00;150,00;OK
+C2 Demonstração completa;Relatórios · mês -11 · saldo;173,13;173,13;OK
+C2 Demonstração completa;Relatórios · mês -11 · pago;300,00;300,00;OK
+C2 Demonstração completa;Relatórios · mês -11 · falta;16.480,00;16.480,00;OK
+C2 Demonstração completa;Relatórios · mês -11 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -10 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -10 · des;2.899,59;2.899,59;OK
+C2 Demonstração completa;Relatórios · mês -10 · par;150,00;150,00;OK
+C2 Demonstração completa;Relatórios · mês -10 · saldo;400,41;400,41;OK
+C2 Demonstração completa;Relatórios · mês -10 · pago;450,00;450,00;OK
+C2 Demonstração completa;Relatórios · mês -10 · falta;16.480,00;16.480,00;OK
+C2 Demonstração completa;Relatórios · mês -10 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -9 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -9 · des;3.019,91;3.019,91;OK
+C2 Demonstração completa;Relatórios · mês -9 · par;150,00;150,00;OK
+C2 Demonstração completa;Relatórios · mês -9 · saldo;280,09;280,09;OK
+C2 Demonstração completa;Relatórios · mês -9 · pago;600,00;600,00;OK
+C2 Demonstração completa;Relatórios · mês -9 · falta;16.480,00;16.480,00;OK
+C2 Demonstração completa;Relatórios · mês -9 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -8 · rec;3.830,00;3.830,00;OK
+C2 Demonstração completa;Relatórios · mês -8 · des;2.939,70;2.939,70;OK
+C2 Demonstração completa;Relatórios · mês -8 · par;150,00;150,00;OK
+C2 Demonstração completa;Relatórios · mês -8 · saldo;740,30;740,30;OK
+C2 Demonstração completa;Relatórios · mês -8 · pago;750,00;750,00;OK
+C2 Demonstração completa;Relatórios · mês -8 · falta;16.480,00;16.480,00;OK
+C2 Demonstração completa;Relatórios · mês -8 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -7 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -7 · des;3.060,03;3.060,03;OK
+C2 Demonstração completa;Relatórios · mês -7 · par;150,00;150,00;OK
+C2 Demonstração completa;Relatórios · mês -7 · saldo;239,97;239,97;OK
+C2 Demonstração completa;Relatórios · mês -7 · pago;900,00;900,00;OK
+C2 Demonstração completa;Relatórios · mês -7 · falta;16.480,00;16.480,00;OK
+C2 Demonstração completa;Relatórios · mês -7 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -6 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -6 · des;3.166,97;3.166,97;OK
+C2 Demonstração completa;Relatórios · mês -6 · par;250,00;250,00;OK
+C2 Demonstração completa;Relatórios · mês -6 · saldo;33,03;33,03;OK
+C2 Demonstração completa;Relatórios · mês -6 · pago;1.150,00;1.150,00;OK
+C2 Demonstração completa;Relatórios · mês -6 · falta;16.380,00;16.380,00;OK
+C2 Demonstração completa;Relatórios · mês -6 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -5 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -5 · des;3.033,30;3.033,30;OK
+C2 Demonstração completa;Relatórios · mês -5 · par;670,00;670,00;OK
+C2 Demonstração completa;Relatórios · mês -5 · saldo;-253,30;-253,30;OK
+C2 Demonstração completa;Relatórios · mês -5 · pago;1.820,00;1.820,00;OK
+C2 Demonstração completa;Relatórios · mês -5 · falta;15.860,00;15.860,00;OK
+C2 Demonstração completa;Relatórios · mês -5 · metas;550,00;550,00;OK
+C2 Demonstração completa;Relatórios · mês -4 · rec;3.450,00;3.450,00;OK
+C2 Demonstração completa;Relatórios · mês -4 · des;2.926,33;2.926,33;OK
+C2 Demonstração completa;Relatórios · mês -4 · par;770,00;770,00;OK
+C2 Demonstração completa;Relatórios · mês -4 · saldo;-246,33;-246,33;OK
+C2 Demonstração completa;Relatórios · mês -4 · pago;2.590,00;2.590,00;OK
+C2 Demonstração completa;Relatórios · mês -4 · falta;15.240,00;15.240,00;OK
+C2 Demonstração completa;Relatórios · mês -4 · metas;650,00;650,00;OK
+C2 Demonstração completa;Relatórios · mês -3 · rec;3.900,00;3.900,00;OK
+C2 Demonstração completa;Relatórios · mês -3 · des;3.100,14;3.100,14;OK
+C2 Demonstração completa;Relatórios · mês -3 · par;1.120,00;1.120,00;OK
+C2 Demonstração completa;Relatórios · mês -3 · saldo;-320,14;-320,14;OK
+C2 Demonstração completa;Relatórios · mês -3 · pago;3.710,00;3.710,00;OK
+C2 Demonstração completa;Relatórios · mês -3 · falta;14.270,00;14.270,00;OK
+C2 Demonstração completa;Relatórios · mês -3 · metas;750,00;750,00;OK
+C2 Demonstração completa;Relatórios · mês -2 · rec;3.600,00;3.600,00;OK
+C2 Demonstração completa;Relatórios · mês -2 · des;2.859,48;2.859,48;OK
+C2 Demonstração completa;Relatórios · mês -2 · par;1.120,00;1.120,00;OK
+C2 Demonstração completa;Relatórios · mês -2 · saldo;-379,48;-379,48;OK
+C2 Demonstração completa;Relatórios · mês -2 · pago;4.830,00;4.830,00;OK
+C2 Demonstração completa;Relatórios · mês -2 · falta;13.300,00;13.300,00;OK
+C2 Demonstração completa;Relatórios · mês -2 · metas;850,00;850,00;OK
+C2 Demonstração completa;Relatórios · mês -1 · rec;5.695,00;5.695,00;OK
+C2 Demonstração completa;Relatórios · mês -1 · des;3.006,55;3.006,55;OK
+C2 Demonstração completa;Relatórios · mês -1 · par;1.120,00;1.120,00;OK
+C2 Demonstração completa;Relatórios · mês -1 · saldo;1.568,45;1.568,45;OK
+C2 Demonstração completa;Relatórios · mês -1 · pago;5.950,00;5.950,00;OK
+C2 Demonstração completa;Relatórios · mês -1 · falta;12.330,00;12.330,00;OK
+C2 Demonstração completa;Relatórios · mês -1 · metas;1.000,00;1.000,00;OK
+C2 Demonstração completa;Relatórios · mês +0 · rec;3.730,00;3.730,00;OK
+C2 Demonstração completa;Relatórios · mês +0 · des;2.830,34;2.830,34;OK
+C2 Demonstração completa;Relatórios · mês +0 · par;970,00;970,00;OK
+C2 Demonstração completa;Relatórios · mês +0 · saldo;-70,34;-70,34;OK
+C2 Demonstração completa;Relatórios · mês +0 · pago;5.950,00;5.950,00;OK
+C2 Demonstração completa;Relatórios · mês +0 · falta;12.330,00;12.330,00;OK
+C2 Demonstração completa;Relatórios · mês +0 · metas;1.230,00;1.230,00;OK
+C2 Demonstração completa;Relatórios · categoria Moradia (mês ref.);1.440,60;1.440,60;OK
+C2 Demonstração completa;Relatórios · categoria Alimentação (mês ref.);500,35;500,35;OK
+C2 Demonstração completa;Relatórios · categoria Transporte (mês ref.);246,00;246,00;OK
+C2 Demonstração completa;Relatórios · categoria Saúde (mês ref.);64,50;64,50;OK
+C2 Demonstração completa;Relatórios · categoria Educação (mês ref.);89,00;89,00;OK
+C2 Demonstração completa;Relatórios · categoria Lazer (mês ref.);60,00;60,00;OK
+C2 Demonstração completa;Relatórios · categoria Assinaturas (mês ref.);99,89;99,89;OK
+C2 Demonstração completa;Relatórios · categoria Compras (mês ref.);330,00;330,00;OK
+C2 Demonstração completa;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C2 Demonstração completa;Meta 1 · Acumulado;900,00;900,00;OK
+C2 Demonstração completa;Meta 1 · % concluído;0,15;0,15;OK
+C2 Demonstração completa;Meta 1 · Quanto falta;5.100,00;5.100,00;OK
+C2 Demonstração completa;Meta 1 · Meses até a data;12,00;12,00;OK
+C2 Demonstração completa;Meta 1 · Guardar por mês;425,00;425,00;OK
+C2 Demonstração completa;Meta 2 · Acumulado;100,00;100,00;OK
+C2 Demonstração completa;Meta 2 · % concluído;0,04;0,04;OK
+C2 Demonstração completa;Meta 2 · Quanto falta;2.400,00;2.400,00;OK
+C2 Demonstração completa;Meta 2 · Meses até a data;7,00;7,00;OK
+C2 Demonstração completa;Meta 2 · Guardar por mês;342,86;342,86;OK
+C2 Demonstração completa;Meta 3 · Acumulado;230,00;230,00;OK
+C2 Demonstração completa;Meta 3 · % concluído;0,07;0,07;OK
+C2 Demonstração completa;Meta 3 · Quanto falta;3.270,00;3.270,00;OK
+C2 Demonstração completa;Meta 3 · Meses até a data;6,00;6,00;OK
+C2 Demonstração completa;Meta 3 · Guardar por mês;545,00;545,00;OK
+C2 Demonstração completa;Simulador · bn · meses;12,00;12,00;OK
+C2 Demonstração completa;Simulador · av · meses;11,00;11,00;OK
+C2 Demonstração completa;Simulador · base · meses;181,00;181,00;OK
+C2 Demonstração completa;Simulador · bn · juros totais;2.544,57;2.544,57;OK
+C2 Demonstração completa;Simulador · av · juros totais;2.338,53;2.338,53;OK
+C2 Demonstração completa;Simulador · base · juros totais;746.930.049,70;746.930.049,70;OK
+C2 Demonstração completa;Simulador · ordem bn;Loja Gama (fictícia) > Empréstimo do tio (fictício) > Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia);Loja Gama (fictícia) > Empréstimo do tio (fictício) > Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia);OK
+C2 Demonstração completa;Simulador · ordem av;Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia) > Loja Gama (fictícia) > Empréstimo do tio (fictício);Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia) > Loja Gama (fictícia) > Empréstimo do tio (fictício);OK
+C2 Demonstração completa;Simulador · valor mensal destinado;1.170,00;1.170,00;OK
+C2 Demonstração completa;Calendário · agenda dia 03/12;03/12/2026;03/12/2026;OK
+C2 Demonstração completa;Calendário · 03/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 03/12 col D;412,35;412,35;OK
+C2 Demonstração completa;Calendário · 03/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 05/12;05/12/2026;05/12/2026;OK
+C2 Demonstração completa;Calendário · 05/12 col C;3.450,00;3.450,00;OK
+C2 Demonstração completa;Calendário · 05/12 col D;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 05/12 col E;100,00;100,00;OK
+C2 Demonstração completa;Calendário · agenda dia 06/12;06/12/2026;06/12/2026;OK
+C2 Demonstração completa;Calendário · 06/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 06/12 col D;180,00;180,00;OK
+C2 Demonstração completa;Calendário · 06/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 07/12;07/12/2026;07/12/2026;OK
+C2 Demonstração completa;Calendário · 07/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 07/12 col D;60,00;60,00;OK
+C2 Demonstração completa;Calendário · 07/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 08/12;08/12/2026;08/12/2026;OK
+C2 Demonstração completa;Calendário · 08/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 08/12 col D;59,99;59,99;OK
+C2 Demonstração completa;Calendário · 08/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 09/12;09/12/2026;09/12/2026;OK
+C2 Demonstração completa;Calendário · 09/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 09/12 col D;96,00;96,00;OK
+C2 Demonstração completa;Calendário · 09/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 10/12;10/12/2026;10/12/2026;OK
+C2 Demonstração completa;Calendário · 10/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 10/12 col D;1.100,00;1.100,00;OK
+C2 Demonstração completa;Calendário · 10/12 col E;350,00;350,00;OK
+C2 Demonstração completa;Calendário · agenda dia 11/12;11/12/2026;11/12/2026;OK
+C2 Demonstração completa;Calendário · 11/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 11/12 col D;64,50;64,50;OK
+C2 Demonstração completa;Calendário · 11/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 12/12;12/12/2026;12/12/2026;OK
+C2 Demonstração completa;Calendário · 12/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 12/12 col D;168,40;168,40;OK
+C2 Demonstração completa;Calendário · 12/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 13/12;13/12/2026;13/12/2026;OK
+C2 Demonstração completa;Calendário · 13/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 13/12 col D;88,00;88,00;OK
+C2 Demonstração completa;Calendário · 13/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 14/12;14/12/2026;14/12/2026;OK
+C2 Demonstração completa;Calendário · 14/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 14/12 col D;150,00;150,00;OK
+C2 Demonstração completa;Calendário · 14/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 15/12;15/12/2026;15/12/2026;OK
+C2 Demonstração completa;Calendário · 15/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 15/12 col D;99,90;99,90;OK
+C2 Demonstração completa;Calendário · 15/12 col E;100,00;100,00;OK
+C2 Demonstração completa;Calendário · agenda dia 18/12;18/12/2026;18/12/2026;OK
+C2 Demonstração completa;Calendário · 18/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 18/12 col D;72,30;72,30;OK
+C2 Demonstração completa;Calendário · 18/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 20/12;20/12/2026;20/12/2026;OK
+C2 Demonstração completa;Calendário · 20/12 col C;280,00;280,00;OK
+C2 Demonstração completa;Calendário · 20/12 col D;89,00;89,00;OK
+C2 Demonstração completa;Calendário · 20/12 col E;420,00;420,00;OK
+C2 Demonstração completa;Calendário · agenda dia 22/12;22/12/2026;22/12/2026;OK
+C2 Demonstração completa;Calendário · 22/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 22/12 col D;39,90;39,90;OK
+C2 Demonstração completa;Calendário · 22/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · agenda dia 23/12;23/12/2026;23/12/2026;OK
+C2 Demonstração completa;Calendário · 23/12 col C;0,00;0,00;OK
+C2 Demonstração completa;Calendário · 23/12 col D;150,00;150,00;OK
+C2 Demonstração completa;Calendário · 23/12 col E;0,00;0,00;OK
+C2 Demonstração completa;Calendário · nº de dias com movimento;16,00;16,00;OK
+C2 Demonstração completa;Diagnóstico · renda total;3.730,00;3.730,00;OK
+C2 Demonstração completa;Diagnóstico · saídas;3.800,34;3.800,34;OK
+C2 Demonstração completa;Diagnóstico · saldo estimado;-70,34;-70,34;OK
+C2 Demonstração completa;Despesas · Plano de celular 08/12 pendente → Atrasada;✖ Atrasada;✖ Atrasada;OK
+C2 Demonstração completa;Despesas · Internet 15/12 → Vence hoje;! Vence hoje;! Vence hoje;OK
+C2 Demonstração completa;Despesas · Água 18/12 → Vence em 3 dias;! Vence em 3 dia(s);! Vence em 3 dia(s);OK
+C2 Demonstração completa;Despesas · Streaming 22/12 (7 dias, alerta=5) → Pendente;Pendente;Pendente;OK
+C2 Demonstração completa;Despesas · Aluguel pago → ✔ Pago;✔ Pago;✔ Pago;OK
+C2 Demonstração completa;Dívida 3 (Loja Gama) → atrasada desde 05/12;✖ Atrasada desde 05/12;✖ Atrasada desde 05/12;OK
+C2 Demonstração completa;Dívida 5 (tio) → vence hoje;! Vence hoje;! Vence hoje;OK
+C2 Demonstração completa;Dívida 6 → Quitada;✔ Quitada;✔ Quitada;OK
+C2 Demonstração completa;Dívida 1 · barra de progresso;contém ■ e %;■■■□□□□□□□  25%;OK
+C2 Demonstração completa;Receitas · venda 20/12 → A receber;A receber;A receber;OK
+C2 Demonstração completa;Simulador · avalanche começa pelo cheque especial (7,9%);Cheque especial;1º  Cheque especial Banco Alfa;OK
+C2 Demonstração completa;Simulador · conclusão gerada;texto com 'juros';Com estes dados, a avalanche gera cerca de R$ 206.04 a menos em juros. A bola de neve quita a primeira dívida em 2 mês(es) — escolha o que for mais fácil de manter.  Atenção: 1 dívida(s) sem juros informados (consideradas 0%).  1 dívida(s) sem parcela: só recebem o valor extra.;OK
+C2 Demonstração completa;Simulador · aviso de dívida sem juros;menciona 'sem juros';Com estes dados, a avalanche gera cerca de R$ 206.04 a menos em juros. A bola de neve quita a primeira dívida em 2 mês(es) — escolha o que for mais fácil de manter.  Atenção: 1 dívida(s) sem juros informados (consideradas 0%).  1 dívida(s) sem parcela: só recebem o valor extra.;OK
+C2 Demonstração completa;Desafio · 8 tarefas marcadas + detectadas ≥ 40%;≥ 0.40;0,60;OK
+C2 Demonstração completa;Calendário · dia 08/12 marcado como atraso (código 3);3,00;3,00;OK
+C2 Demonstração completa;Calendário · hoje (15/12) destacado (código 2);2,00;2,00;OK
+C2 Demonstração completa;Diagnóstico · indicador de atraso;começa com ✖;✖ 3 conta(s) em atraso;OK
+C2 Demonstração completa;Diagnóstico · 1ª sugestão trata das contas em atraso;menciona atraso;•  Há contas em atraso. Fale com o credor o quanto antes para negociar: juros e multas podem aumentar o valor.;OK
+C2 Demonstração completa;Diagnóstico · sugestão sobre juros não informados;presente;True;OK
+C2 Demonstração completa;Relatórios · comparação com mês anterior (receitas);5.695,00;5.695,00;OK
+C3 Mês anterior selecionado (julho/2026);Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Saldo atual;1.980,75;1.980,75;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Receitas do mês;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Despesas + parcelas do mês;3.703,30;3.703,30;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Disponível até o fim do mês;779,66;779,66;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Dívidas em aberto;10.400,00;10.400,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Já pago em dívidas;5.950,00;5.950,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Contas a vencer (qtd);5,00;5,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Renda comprometida;1,07;1,07;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Contas a vencer (R$);781,20;781,20;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Contas atrasadas (qtd);3,00;3,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Contas atrasadas (R$);509,99;509,99;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 1 (conta);Loja Gama (fictícia);Loja Gama (fictícia);OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 1 (vencimento);05/12/2026;05/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 1 (valor);100,00;100,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 2 (conta);Plano de celular;Plano de celular;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 2 (vencimento);08/12/2026;08/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 2 (valor);59,99;59,99;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 3 (conta);Cartão Banco Alfa (fictício);Cartão Banco Alfa (fictício);OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 3 (vencimento);10/12/2026;10/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 3 (valor);350,00;350,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 4 (conta);Internet;Internet;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 4 (vencimento);15/12/2026;15/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 4 (valor);99,90;99,90;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 5 (conta);Empréstimo do tio (fictício);Empréstimo do tio (fictício);OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 5 (vencimento);15/12/2026;15/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 5 (valor);100,00;100,00;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 6 (conta);Água;Água;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 6 (vencimento);18/12/2026;18/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Painel · Alerta 6 (valor);72,30;72,30;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 1 · Falta pagar;3.150,00;3.150,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 1 · Já pago;1.050,00;1.050,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 1 · Próximo vencimento;10/12/2026;10/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 1 · Código de situação;2,00;2,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 1 · Parcela no mês de referência;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 2 · Falta pagar;5.200,00;5.200,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 2 · Já pago;2.100,00;2.100,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 2 · Próximo vencimento;20/12/2026;20/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 2 · Código de situação;3,00;3,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 2 · Parcela no mês de referência;420,00;420,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 3 · Falta pagar;600,00;600,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 3 · Já pago;600,00;600,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 3 · Próximo vencimento;05/12/2026;05/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 3 · Código de situação;2,00;2,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 3 · Parcela no mês de referência;100,00;100,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 4 · Falta pagar;850,00;850,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 4 · Já pago;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 4 · Próximo vencimento;28/12/2026;28/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 4 · Código de situação;4,00;4,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 4 · Parcela no mês de referência;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 5 · Falta pagar;600,00;600,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 5 · Já pago;400,00;400,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 5 · Próximo vencimento;15/12/2026;15/12/2026;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 5 · Código de situação;3,00;3,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 5 · Parcela no mês de referência;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 6 · Falta pagar;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 6 · Já pago;1.800,00;1.800,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 6 · Próximo vencimento;;;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 6 · Código de situação;1,00;1,00;OK
+C3 Mês anterior selecionado (julho/2026);Dívida 6 · Parcela no mês de referência;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · rec;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · des;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · par;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · saldo;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · pago;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -11 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · rec;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · des;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · par;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · saldo;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · pago;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -10 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · rec;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · des;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · par;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · saldo;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · pago;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -9 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · rec;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · des;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · par;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · saldo;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · pago;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -8 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · rec;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · des;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · saldo;-150,00;-150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · pago;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -7 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · des;3.126,87;3.126,87;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · saldo;173,13;173,13;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · pago;300,00;300,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -6 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · des;2.899,59;2.899,59;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · saldo;400,41;400,41;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · pago;450,00;450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -5 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · des;3.019,91;3.019,91;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · saldo;280,09;280,09;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · pago;600,00;600,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -4 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · rec;3.830,00;3.830,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · des;2.939,70;2.939,70;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · saldo;740,30;740,30;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · pago;750,00;750,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -3 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · des;3.060,03;3.060,03;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · par;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · saldo;239,97;239,97;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · pago;900,00;900,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · falta;16.480,00;16.480,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -2 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · des;3.166,97;3.166,97;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · par;250,00;250,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · saldo;33,03;33,03;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · pago;1.150,00;1.150,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · falta;16.380,00;16.380,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês -1 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · rec;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · des;3.033,30;3.033,30;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · par;670,00;670,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · saldo;-253,30;-253,30;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · pago;1.820,00;1.820,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · falta;15.860,00;15.860,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · mês +0 · metas;550,00;550,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Moradia (mês ref.);1.440,60;1.440,60;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Alimentação (mês ref.);825,78;825,78;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Transporte (mês ref.);258,30;258,30;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Saúde (mês ref.);67,73;67,73;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Educação (mês ref.);89,00;89,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Lazer (mês ref.);63,00;63,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Assinaturas (mês ref.);99,89;99,89;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Compras (mês ref.);189,00;189,00;OK
+C3 Mês anterior selecionado (julho/2026);Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 1 · Acumulado;900,00;900,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 1 · % concluído;0,15;0,15;OK
+C3 Mês anterior selecionado (julho/2026);Meta 1 · Quanto falta;5.100,00;5.100,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 1 · Meses até a data;12,00;12,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 1 · Guardar por mês;425,00;425,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 2 · Acumulado;100,00;100,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 2 · % concluído;0,04;0,04;OK
+C3 Mês anterior selecionado (julho/2026);Meta 2 · Quanto falta;2.400,00;2.400,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 2 · Meses até a data;7,00;7,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 2 · Guardar por mês;342,86;342,86;OK
+C3 Mês anterior selecionado (julho/2026);Meta 3 · Acumulado;230,00;230,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 3 · % concluído;0,07;0,07;OK
+C3 Mês anterior selecionado (julho/2026);Meta 3 · Quanto falta;3.270,00;3.270,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 3 · Meses até a data;6,00;6,00;OK
+C3 Mês anterior selecionado (julho/2026);Meta 3 · Guardar por mês;545,00;545,00;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · bn · meses;12,00;12,00;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · av · meses;11,00;11,00;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · base · meses;181,00;181,00;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · bn · juros totais;2.544,57;2.544,57;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · av · juros totais;2.338,53;2.338,53;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · base · juros totais;746.930.049,70;746.930.049,70;OK
+C3 Mês anterior selecionado (julho/2026);Simulador · ordem bn;Loja Gama (fictícia) > Empréstimo do tio (fictício) > Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia);Loja Gama (fictícia) > Empréstimo do tio (fictício) > Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia);OK
+C3 Mês anterior selecionado (julho/2026);Simulador · ordem av;Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia) > Loja Gama (fictícia) > Empréstimo do tio (fictício);Cheque especial Banco Alfa > Cartão Banco Alfa (fictício) > Financeira Beta (fictícia) > Loja Gama (fictícia) > Empréstimo do tio (fictício);OK
+C3 Mês anterior selecionado (julho/2026);Simulador · valor mensal destinado;1.170,00;1.170,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 01/07;01/07/2026;01/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 01/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 01/07 col D;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 01/07 col E;150,00;150,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 03/07;03/07/2026;03/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 03/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 03/07 col D;432,97;432,97;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 03/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 05/07;05/07/2026;05/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 05/07 col C;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 05/07 col D;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 05/07 col E;100,00;100,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 06/07;06/07/2026;06/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 06/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 06/07 col D;189,00;189,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 06/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 07/07;07/07/2026;07/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 07/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 07/07 col D;63,00;63,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 07/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 08/07;08/07/2026;08/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 08/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 08/07 col D;59,99;59,99;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 08/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 09/07;09/07/2026;09/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 09/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 09/07 col D;100,80;100,80;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 09/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 10/07;10/07/2026;10/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 10/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 10/07 col D;1.100,00;1.100,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 10/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 11/07;11/07/2026;11/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 11/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 11/07 col D;67,73;67,73;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 11/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 12/07;12/07/2026;12/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 12/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 12/07 col D;168,40;168,40;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 12/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 13/07;13/07/2026;13/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 13/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 13/07 col D;92,40;92,40;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 13/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 14/07;14/07/2026;14/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 14/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 14/07 col D;157,50;157,50;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 14/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 15/07;15/07/2026;15/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 15/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 15/07 col D;99,90;99,90;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 15/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 17/07;17/07/2026;17/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 17/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 17/07 col D;300,41;300,41;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 17/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 18/07;18/07/2026;18/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 18/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 18/07 col D;72,30;72,30;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 18/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 20/07;20/07/2026;20/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 20/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 20/07 col D;89,00;89,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 20/07 col E;420,00;420,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · agenda dia 22/07;22/07/2026;22/07/2026;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 22/07 col C;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 22/07 col D;39,90;39,90;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · 22/07 col E;0,00;0,00;OK
+C3 Mês anterior selecionado (julho/2026);Calendário · nº de dias com movimento;17,00;17,00;OK
+C3 Mês anterior selecionado (julho/2026);Diagnóstico · renda total;3.450,00;3.450,00;OK
+C3 Mês anterior selecionado (julho/2026);Diagnóstico · saídas;3.703,30;3.703,30;OK
+C3 Mês anterior selecionado (julho/2026);Diagnóstico · saldo estimado;-253,30;-253,30;OK
+C4 Valores inválidos e campos vazios;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Painel · Saldo atual;1.070,00;1.070,00;OK
+C4 Valores inválidos e campos vazios;Painel · Receitas do mês;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Painel · Despesas + parcelas do mês;430,00;430,00;OK
+C4 Valores inválidos e campos vazios;Painel · Disponível até o fim do mês;670,00;670,00;OK
+C4 Valores inválidos e campos vazios;Painel · Dívidas em aberto;2.300,00;2.300,00;OK
+C4 Valores inválidos e campos vazios;Painel · Já pago em dívidas;1.200,00;1.200,00;OK
+C4 Valores inválidos e campos vazios;Painel · Contas a vencer (qtd);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Painel · Renda comprometida;0,43;0,43;OK
+C4 Valores inválidos e campos vazios;Painel · Contas a vencer (R$);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Painel · Contas atrasadas (qtd);1,00;1,00;OK
+C4 Valores inválidos e campos vazios;Painel · Contas atrasadas (R$);200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Painel · Alerta 1 (conta);Válida;Válida;OK
+C4 Valores inválidos e campos vazios;Painel · Alerta 1 (vencimento);05/12/2026;05/12/2026;OK
+C4 Valores inválidos e campos vazios;Painel · Alerta 1 (valor);200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Dívida 1 · Falta pagar;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Dívida 1 · Já pago;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Dívida 1 · Próximo vencimento;;;OK
+C4 Valores inválidos e campos vazios;Dívida 1 · Código de situação;7,00;7,00;OK
+C4 Valores inválidos e campos vazios;Dívida 1 · Parcela no mês de referência;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Dívida 2 · Falta pagar;500,00;500,00;OK
+C4 Valores inválidos e campos vazios;Dívida 2 · Já pago;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Dívida 2 · Próximo vencimento;;;OK
+C4 Valores inválidos e campos vazios;Dívida 2 · Código de situação;6,00;6,00;OK
+C4 Valores inválidos e campos vazios;Dívida 2 · Parcela no mês de referência;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Dívida 3 · Falta pagar;1.800,00;1.800,00;OK
+C4 Valores inválidos e campos vazios;Dívida 3 · Já pago;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Dívida 3 · Próximo vencimento;28/12/2026;28/12/2026;OK
+C4 Valores inválidos e campos vazios;Dívida 3 · Código de situação;5,00;5,00;OK
+C4 Valores inválidos e campos vazios;Dívida 3 · Parcela no mês de referência;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · pago;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · falta;2.900,00;2.900,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -11 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · pago;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · falta;2.800,00;2.800,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -10 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · pago;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · falta;2.700,00;2.700,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -9 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · pago;400,00;400,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · falta;2.600,00;2.600,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -8 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · pago;500,00;500,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · falta;2.500,00;2.500,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -7 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · pago;600,00;600,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · falta;2.400,00;2.400,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -6 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · pago;700,00;700,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · falta;2.300,00;2.300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -5 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · pago;800,00;800,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · falta;2.200,00;2.200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -4 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · pago;900,00;900,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · falta;2.100,00;2.100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -3 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · par;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · saldo;-100,00;-100,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · pago;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · falta;2.000,00;2.000,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -2 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · rec;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · des;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · par;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · saldo;-200,00;-200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · pago;1.300,00;1.300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · falta;1.700,00;1.700,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês -1 · metas;300,00;300,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · rec;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · des;230,00;230,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · par;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · saldo;570,00;570,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · pago;1.400,00;1.400,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · falta;1.600,00;1.600,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · mês +0 · metas;350,00;350,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Moradia (mês ref.);200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 1 · Acumulado;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 1 · % concluído;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 1 · Quanto falta;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 1 · Meses até a data;1,00;1,00;OK
+C4 Valores inválidos e campos vazios;Meta 1 · Guardar por mês;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 2 · Acumulado;250,00;250,00;OK
+C4 Valores inválidos e campos vazios;Meta 2 · % concluído;0,25;0,25;OK
+C4 Valores inválidos e campos vazios;Meta 2 · Quanto falta;750,00;750,00;OK
+C4 Valores inválidos e campos vazios;Meta 2 · Meses até a data;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Meta 2 · Guardar por mês;750,00;750,00;OK
+C4 Valores inválidos e campos vazios;Meta 3 · Acumulado;100,00;100,00;OK
+C4 Valores inválidos e campos vazios;Meta 3 · % concluído;0,20;0,20;OK
+C4 Valores inválidos e campos vazios;Meta 3 · Quanto falta;400,00;400,00;OK
+C4 Valores inválidos e campos vazios;Simulador · bn · meses;14,00;14,00;OK
+C4 Valores inválidos e campos vazios;Simulador · av · meses;14,00;14,00;OK
+C4 Valores inválidos e campos vazios;Simulador · base · meses;181,00;181,00;OK
+C4 Valores inválidos e campos vazios;Simulador · bn · juros totais;330,06;330,06;OK
+C4 Valores inválidos e campos vazios;Simulador · av · juros totais;330,06;330,06;OK
+C4 Valores inválidos e campos vazios;Simulador · base · juros totais;330,06;330,06;OK
+C4 Valores inválidos e campos vazios;Simulador · ordem bn;Sem data > Negociando;Sem data > Negociando;OK
+C4 Valores inválidos e campos vazios;Simulador · ordem av;Negociando > Sem data;Negociando > Sem data;OK
+C4 Valores inválidos e campos vazios;Simulador · valor mensal destinado;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Calendário · agenda dia 04/12;04/12/2026;04/12/2026;OK
+C4 Valores inválidos e campos vazios;Calendário · 04/12 col C;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 04/12 col D;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 04/12 col E;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · agenda dia 05/12;05/12/2026;05/12/2026;OK
+C4 Valores inválidos e campos vazios;Calendário · 05/12 col C;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 05/12 col D;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 05/12 col E;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · agenda dia 06/12;06/12/2026;06/12/2026;OK
+C4 Valores inválidos e campos vazios;Calendário · 06/12 col C;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 06/12 col D;30,00;30,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 06/12 col E;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · agenda dia 28/12;28/12/2026;28/12/2026;OK
+C4 Valores inválidos e campos vazios;Calendário · 28/12 col C;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 28/12 col D;0,00;0,00;OK
+C4 Valores inválidos e campos vazios;Calendário · 28/12 col E;200,00;200,00;OK
+C4 Valores inválidos e campos vazios;Calendário · nº de dias com movimento;4,00;4,00;OK
+C4 Valores inválidos e campos vazios;Diagnóstico · renda total;1.000,00;1.000,00;OK
+C4 Valores inválidos e campos vazios;Diagnóstico · saídas;430,00;430,00;OK
+C4 Valores inválidos e campos vazios;Diagnóstico · saldo estimado;570,00;570,00;OK
+C4 Valores inválidos e campos vazios;Receita negativa → ⚠ Valor inválido;⚠ Valor inválido;⚠ Valor inválido;OK
+C4 Valores inválidos e campos vazios;Receita com texto no valor → ⚠ Valor inválido;⚠ Valor inválido;⚠ Valor inválido;OK
+C4 Valores inválidos e campos vazios;Receita sem data → ⚠ Informe a data;⚠ Informe a data;⚠ Informe a data;OK
+C4 Valores inválidos e campos vazios;Despesa zero → ⚠ Valor inválido;⚠ Valor inválido;⚠ Valor inválido;OK
+C4 Valores inválidos e campos vazios;Despesa com data em texto → ⚠ Informe a data;⚠ Informe a data;⚠ Informe a data;OK
+C4 Valores inválidos e campos vazios;Despesa negativa → ⚠ Valor inválido;⚠ Valor inválido;⚠ Valor inválido;OK
+C4 Valores inválidos e campos vazios;Dívida com pagas > total → ⚠ Pagas > total;⚠ Pagas > total;⚠ Pagas > total;OK
+C4 Valores inválidos e campos vazios;Dívida sem data → ⚠ Informe o vencimento;⚠ Informe o vencimento;⚠ Informe o vencimento;OK
+C4 Valores inválidos e campos vazios;Meta com valor 0 → ⚠ Informe o valor desejado;⚠ Informe o valor desejado;⚠ Informe o valor desejado;OK
+C4 Valores inválidos e campos vazios;Meta com prazo vencido → ! Prazo encerrado;! Prazo encerrado;! Prazo encerrado;OK
+C5 Simulador — três dívidas conhecidas;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Saldo atual;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Receitas do mês;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Despesas + parcelas do mês;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Disponível até o fim do mês;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Dívidas em aberto;4.500,00;4.500,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Já pago em dívidas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Contas a vencer (qtd);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Renda comprometida;—;—;OK
+C5 Simulador — três dívidas conhecidas;Painel · Contas a vencer (R$);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Contas atrasadas (qtd);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Contas atrasadas (R$);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Painel · Mensagem sem alertas;começa com ✔;✔ Nada vencendo nos próximos dias. Tudo em dia!;OK
+C5 Simulador — três dívidas conhecidas;Dívida 1 · Falta pagar;1.000,00;1.000,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 1 · Já pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 1 · Próximo vencimento;10/01/2027;10/01/2027;OK
+C5 Simulador — três dívidas conhecidas;Dívida 1 · Código de situação;4,00;4,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 1 · Parcela no mês de referência;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 2 · Falta pagar;500,00;500,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 2 · Já pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 2 · Próximo vencimento;10/01/2027;10/01/2027;OK
+C5 Simulador — três dívidas conhecidas;Dívida 2 · Código de situação;4,00;4,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 2 · Parcela no mês de referência;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 3 · Falta pagar;3.000,00;3.000,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 3 · Já pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 3 · Próximo vencimento;10/01/2027;10/01/2027;OK
+C5 Simulador — três dívidas conhecidas;Dívida 3 · Código de situação;4,00;4,00;OK
+C5 Simulador — três dívidas conhecidas;Dívida 3 · Parcela no mês de referência;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -11 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -10 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -9 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -8 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -7 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -6 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -5 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -4 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -3 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -2 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês -1 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · rec;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · des;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · par;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · saldo;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · pago;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · falta;7.000,00;7.000,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · mês +0 · metas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Moradia (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Simulador · bn · meses;16,00;16,00;OK
+C5 Simulador — três dívidas conhecidas;Simulador · av · meses;16,00;16,00;OK
+C5 Simulador — três dívidas conhecidas;Simulador · base · meses;181,00;181,00;OK
+C5 Simulador — três dívidas conhecidas;Simulador · bn · juros totais;1.791,17;1.791,17;OK
+C5 Simulador — três dívidas conhecidas;Simulador · av · juros totais;1.594,21;1.594,21;OK
+C5 Simulador — três dívidas conhecidas;Simulador · base · juros totais;27.063,52;27.063,52;OK
+C5 Simulador — três dívidas conhecidas;Simulador · ordem bn;Dívida B > Dívida A > Dívida C;Dívida B > Dívida A > Dívida C;OK
+C5 Simulador — três dívidas conhecidas;Simulador · ordem av;Dívida C > Dívida B > Dívida A;Dívida C > Dívida B > Dívida A;OK
+C5 Simulador — três dívidas conhecidas;Simulador · valor mensal destinado;400,00;400,00;OK
+C5 Simulador — três dívidas conhecidas;Calendário · nº de dias com movimento;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Diagnóstico · renda total;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Diagnóstico · saídas;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Diagnóstico · saldo estimado;0,00;0,00;OK
+C5 Simulador — três dívidas conhecidas;Bola de neve: ordem por menor saldo;1º Dívida B;1º  Dívida B;OK
+C5 Simulador — três dívidas conhecidas;Avalanche: ordem por maior juros;1º Dívida C;1º  Dívida C;OK
+C6 Simulador — orçamento insuficiente;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Saldo atual;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Receitas do mês;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Despesas + parcelas do mês;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Disponível até o fim do mês;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Dívidas em aberto;10.000,00;10.000,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Já pago em dívidas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Contas a vencer (qtd);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Renda comprometida;—;—;OK
+C6 Simulador — orçamento insuficiente;Painel · Contas a vencer (R$);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Contas atrasadas (qtd);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Contas atrasadas (R$);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Painel · Mensagem sem alertas;começa com ✔;✔ Nada vencendo nos próximos dias. Tudo em dia!;OK
+C6 Simulador — orçamento insuficiente;Dívida 1 · Falta pagar;10.000,00;10.000,00;OK
+C6 Simulador — orçamento insuficiente;Dívida 1 · Já pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Dívida 1 · Próximo vencimento;10/01/2027;10/01/2027;OK
+C6 Simulador — orçamento insuficiente;Dívida 1 · Código de situação;4,00;4,00;OK
+C6 Simulador — orçamento insuficiente;Dívida 1 · Parcela no mês de referência;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -11 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -10 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -9 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -8 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -7 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -6 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -5 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -4 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -3 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -2 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês -1 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · rec;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · des;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · par;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · saldo;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · pago;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · falta;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · mês +0 · metas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Moradia (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Simulador · bn · meses;181,00;181,00;OK
+C6 Simulador — orçamento insuficiente;Simulador · av · meses;181,00;181,00;OK
+C6 Simulador — orçamento insuficiente;Simulador · base · meses;181,00;181,00;OK
+C6 Simulador — orçamento insuficiente;Simulador · bn · juros totais;26.119.567,36;26.119.567,36;OK
+C6 Simulador — orçamento insuficiente;Simulador · av · juros totais;26.119.567,36;26.119.567,36;OK
+C6 Simulador — orçamento insuficiente;Simulador · base · juros totais;26.119.567,36;26.119.567,36;OK
+C6 Simulador — orçamento insuficiente;Simulador · ordem bn;Rotativo;Rotativo;OK
+C6 Simulador — orçamento insuficiente;Simulador · ordem av;Rotativo;Rotativo;OK
+C6 Simulador — orçamento insuficiente;Simulador · valor mensal destinado;300,00;300,00;OK
+C6 Simulador — orçamento insuficiente;Calendário · nº de dias com movimento;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Diagnóstico · renda total;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Diagnóstico · saídas;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Diagnóstico · saldo estimado;0,00;0,00;OK
+C6 Simulador — orçamento insuficiente;Juros > pagamento → 'mais de 15 anos';mais de 15 anos;mais de 15 anos;OK
+C6 Simulador — orçamento insuficiente;Aviso de orçamento insuficiente;começa com ⚠;⚠ Com o valor atual, as dívidas não são quitadas em 15 anos (os juros consomem os pagamentos ou há dívidas sem parcela). Aumente o valor extra ou negocie as condições.;OK
+C7 Renda zero (só despesas);Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Saldo atual;0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Receitas do mês;0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Despesas + parcelas do mês;900,00;900,00;OK
+C7 Renda zero (só despesas);Painel · Disponível até o fim do mês;-900,00;-900,00;OK
+C7 Renda zero (só despesas);Painel · Dívidas em aberto;0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Já pago em dívidas;0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Contas a vencer (qtd);0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Renda comprometida;—;—;OK
+C7 Renda zero (só despesas);Painel · Contas a vencer (R$);0,00;0,00;OK
+C7 Renda zero (só despesas);Painel · Contas atrasadas (qtd);1,00;1,00;OK
+C7 Renda zero (só despesas);Painel · Contas atrasadas (R$);900,00;900,00;OK
+C7 Renda zero (só despesas);Painel · Alerta 1 (conta);Aluguel;Aluguel;OK
+C7 Renda zero (só despesas);Painel · Alerta 1 (vencimento);10/12/2026;10/12/2026;OK
+C7 Renda zero (só despesas);Painel · Alerta 1 (valor);900,00;900,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -11 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -10 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -9 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -8 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -7 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -6 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -5 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -4 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -3 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -2 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · des;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · saldo;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês -1 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · rec;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · des;900,00;900,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · par;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · saldo;-900,00;-900,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · pago;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · falta;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · mês +0 · metas;0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Moradia (mês ref.);900,00;900,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C7 Renda zero (só despesas);Simulador · sem dívidas mostra '—';—;—;OK
+C7 Renda zero (só despesas);Calendário · agenda dia 10/12;10/12/2026;10/12/2026;OK
+C7 Renda zero (só despesas);Calendário · 10/12 col C;0,00;0,00;OK
+C7 Renda zero (só despesas);Calendário · 10/12 col D;900,00;900,00;OK
+C7 Renda zero (só despesas);Calendário · 10/12 col E;0,00;0,00;OK
+C7 Renda zero (só despesas);Calendário · nº de dias com movimento;1,00;1,00;OK
+C7 Renda zero (só despesas);Diagnóstico · renda total;2.500,00;2.500,00;OK
+C7 Renda zero (só despesas);Diagnóstico · saídas;900,00;900,00;OK
+C7 Renda zero (só despesas);Diagnóstico · saldo estimado;1.600,00;1.600,00;OK
+C7 Renda zero (só despesas);Comprometida sem renda → '—';—;—;OK
+C7 Renda zero (só despesas);Indicador de equilíbrio (2.500 − 900) → sobra;começa com ✔;✔ Sobra dinheiro no mês;OK
+C7 Renda zero (só despesas);Indicador de comprometimento usa renda informada (36%);começa com ✔;✔ Dentro da referência (70%);OK
+C7 Renda zero (só despesas);Diagnóstico usa resposta manual de renda quando informada;2.500,00;2.500,00;OK
+C8 Virada de ano e fim de mês;Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Painel · Saldo atual;6.400,00;6.400,00;OK
+C8 Virada de ano e fim de mês;Painel · Receitas do mês;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Painel · Despesas + parcelas do mês;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Painel · Disponível até o fim do mês;6.100,00;6.100,00;OK
+C8 Virada de ano e fim de mês;Painel · Dívidas em aberto;600,00;600,00;OK
+C8 Virada de ano e fim de mês;Painel · Já pago em dívidas;1.400,00;1.400,00;OK
+C8 Virada de ano e fim de mês;Painel · Contas a vencer (qtd);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Painel · Renda comprometida;—;—;OK
+C8 Virada de ano e fim de mês;Painel · Contas a vencer (R$);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Painel · Contas atrasadas (qtd);1,00;1,00;OK
+C8 Virada de ano e fim de mês;Painel · Contas atrasadas (R$);100,00;100,00;OK
+C8 Virada de ano e fim de mês;Painel · Alerta 1 (conta);Loja Y;Loja Y;OK
+C8 Virada de ano e fim de mês;Painel · Alerta 1 (vencimento);31/12/2026;31/12/2026;OK
+C8 Virada de ano e fim de mês;Painel · Alerta 1 (valor);100,00;100,00;OK
+C8 Virada de ano e fim de mês;Dívida 1 · Falta pagar;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Dívida 1 · Já pago;1.200,00;1.200,00;OK
+C8 Virada de ano e fim de mês;Dívida 1 · Próximo vencimento;31/01/2027;31/01/2027;OK
+C8 Virada de ano e fim de mês;Dívida 1 · Código de situação;4,00;4,00;OK
+C8 Virada de ano e fim de mês;Dívida 1 · Parcela no mês de referência;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Dívida 2 · Falta pagar;400,00;400,00;OK
+C8 Virada de ano e fim de mês;Dívida 2 · Já pago;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Dívida 2 · Próximo vencimento;31/12/2026;31/12/2026;OK
+C8 Virada de ano e fim de mês;Dívida 2 · Código de situação;2,00;2,00;OK
+C8 Virada de ano e fim de mês;Dívida 2 · Parcela no mês de referência;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · pago;300,00;300,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · falta;1.700,00;1.700,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -11 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · pago;400,00;400,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · falta;1.600,00;1.600,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -10 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · pago;500,00;500,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · falta;1.500,00;1.500,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -9 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · pago;600,00;600,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · falta;1.400,00;1.400,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -8 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · pago;700,00;700,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · falta;1.300,00;1.300,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -7 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · pago;800,00;800,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · falta;1.200,00;1.200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -6 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · par;100,00;100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · saldo;-100,00;-100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · pago;900,00;900,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · falta;1.100,00;1.100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -5 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · par;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · saldo;-200,00;-200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · pago;1.100,00;1.100,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · falta;900,00;900,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -4 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · par;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · saldo;-200,00;-200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · pago;1.300,00;1.300,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · falta;700,00;700,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -3 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · rec;3.000,00;3.000,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · par;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · saldo;2.800,00;2.800,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · pago;1.400,00;1.400,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · falta;600,00;600,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -2 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · rec;3.000,00;3.000,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · par;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · saldo;2.800,00;2.800,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · pago;1.400,00;1.400,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · falta;600,00;600,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês -1 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · rec;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · des;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · par;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · saldo;-200,00;-200,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · pago;1.400,00;1.400,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · falta;600,00;600,00;OK
+C8 Virada de ano e fim de mês;Relatórios · mês +0 · metas;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Moradia (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C8 Virada de ano e fim de mês;Simulador · bn · meses;4,00;4,00;OK
+C8 Virada de ano e fim de mês;Simulador · av · meses;4,00;4,00;OK
+C8 Virada de ano e fim de mês;Simulador · base · meses;4,00;4,00;OK
+C8 Virada de ano e fim de mês;Simulador · bn · juros totais;9,46;9,46;OK
+C8 Virada de ano e fim de mês;Simulador · av · juros totais;9,46;9,46;OK
+C8 Virada de ano e fim de mês;Simulador · base · juros totais;9,46;9,46;OK
+C8 Virada de ano e fim de mês;Simulador · ordem bn;Cartão X > Loja Y;Cartão X > Loja Y;OK
+C8 Virada de ano e fim de mês;Simulador · ordem av;Cartão X > Loja Y;Cartão X > Loja Y;OK
+C8 Virada de ano e fim de mês;Simulador · valor mensal destinado;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Calendário · agenda dia 28/02;28/02/2027;28/02/2027;OK
+C8 Virada de ano e fim de mês;Calendário · 28/02 col C;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Calendário · 28/02 col D;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Calendário · 28/02 col E;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Calendário · nº de dias com movimento;1,00;1,00;OK
+C8 Virada de ano e fim de mês;Diagnóstico · renda total;0,00;0,00;OK
+C8 Virada de ano e fim de mês;Diagnóstico · saídas;200,00;200,00;OK
+C8 Virada de ano e fim de mês;Diagnóstico · saldo estimado;-200,00;-200,00;OK
+C8 Virada de ano e fim de mês;1ª parcela 31/01/2026, 12 pagas → próximo 31/01/2027;31/01/2027;31/01/2027;OK
+C8 Virada de ano e fim de mês;1ª parcela 31/10/2026 → parcela de fev/2027 vence 28/02;28/02/2027;28/02/2027;OK
+C9 Ano bissexto (fevereiro/2028);Recálculo sem erros de fórmula (#REF!, #VALUE!, #DIV/0!, #NAME?…);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Saldo atual;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Receitas do mês;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Despesas + parcelas do mês;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Disponível até o fim do mês;-200,00;-200,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Dívidas em aberto;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Já pago em dívidas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Contas a vencer (qtd);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Renda comprometida;—;—;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Contas a vencer (R$);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Contas atrasadas (qtd);1,00;1,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Contas atrasadas (R$);100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Alerta 1 (conta);Parcelado Z;Parcelado Z;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Alerta 1 (vencimento);31/01/2028;31/01/2028;OK
+C9 Ano bissexto (fevereiro/2028);Painel · Alerta 1 (valor);100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Dívida 1 · Falta pagar;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Dívida 1 · Já pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Dívida 1 · Próximo vencimento;31/01/2028;31/01/2028;OK
+C9 Ano bissexto (fevereiro/2028);Dívida 1 · Código de situação;2,00;2,00;OK
+C9 Ano bissexto (fevereiro/2028);Dívida 1 · Parcela no mês de referência;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -11 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -10 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -9 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -8 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -7 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -6 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -5 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -4 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -3 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · par;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · saldo;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -2 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · par;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · saldo;-100,00;-100,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês -1 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · rec;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · des;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · par;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · saldo;-100,00;-100,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · pago;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · falta;1.200,00;1.200,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · mês +0 · metas;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Moradia (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Alimentação (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Transporte (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Saúde (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Educação (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Lazer (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Assinaturas (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Compras (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Relatórios · categoria Outros (mês ref.);0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · bn · meses;12,00;12,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · av · meses;12,00;12,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · base · meses;12,00;12,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · bn · juros totais;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · av · juros totais;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · base · juros totais;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · ordem bn;Parcelado Z;Parcelado Z;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · ordem av;Parcelado Z;Parcelado Z;OK
+C9 Ano bissexto (fevereiro/2028);Simulador · valor mensal destinado;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Calendário · agenda dia 29/02;29/02/2028;29/02/2028;OK
+C9 Ano bissexto (fevereiro/2028);Calendário · 29/02 col C;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Calendário · 29/02 col D;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Calendário · 29/02 col E;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Calendário · nº de dias com movimento;1,00;1,00;OK
+C9 Ano bissexto (fevereiro/2028);Diagnóstico · renda total;0,00;0,00;OK
+C9 Ano bissexto (fevereiro/2028);Diagnóstico · saídas;100,00;100,00;OK
+C9 Ano bissexto (fevereiro/2028);Diagnóstico · saldo estimado;-100,00;-100,00;OK
+C9 Ano bissexto (fevereiro/2028);1ª parcela 31/01/2028 → fev/2028 vence 29/02 (bissexto);29/02/2028;29/02/2028;OK

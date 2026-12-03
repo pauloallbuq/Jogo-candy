@@ -7,3 +7,5 @@ export_presets.cfg
 # Mono-specific ignores
 .mono/
 data_*/
+FINANCAS-NO-CONTROLE/_desenvolvimento/_cenarios/
+FINANCAS-NO-CONTROLE/_desenvolvimento/__pycache__/
