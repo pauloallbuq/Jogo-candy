@@ -25,5 +25,18 @@ primeiros segundos do processo (compilação JIT) os desvios são maiores (p95 a
 | 500 Hz | 499,9 Hz | 0 µs / 65–94 µs / 1,6–2,1 ms | 2 µs |
 | 1000 Hz | 999,7 Hz | 0 µs / 1–143 µs / 0,4–1,9 ms | 1–2 µs |
 
+## Windows — GitHub Actions `windows-latest` (VM compartilhada), 17/12/2026, 1 execução
+
+| Medida | Resultado |
+|---|---|
+| Pipeline a 8 kHz, p50 / p95 / p99 / máx | 12 / 18 / 31 µs / 1,0 ms |
+| Controle virtual 125 Hz: obtida, desvio p99 / máx | 125,0 Hz, 35 µs / 43 µs |
+| Controle virtual 250 Hz | 250,0 Hz, 0 µs / 187 µs |
+| Controle virtual 500 Hz | 499,9 Hz, 453 µs / 6,8 ms |
+| Controle virtual 1000 Hz | 999,7 Hz, 13 µs / 281 µs |
+| Montagem do quadro p99 | 1 µs |
+
+Sem driver ViGEm (controle nulo) e sem mouse físico. Uma execução só: a cauda de 500 Hz é um pico isolado da VM.
+
 ## Windows (máquina de referência: Ryzen 7, 32 GB, Win 10/11)
 **Ainda não medido** (inclusive o loop do controle virtual com o ViGEmBus real). Rodar o comando acima e o Dashboard com mouse real e registrar aqui.
