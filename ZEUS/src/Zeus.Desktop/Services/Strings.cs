@@ -15,7 +15,7 @@ public static class Strings
         ["Calibration"] = ("Calibração", "Calibration"),
         ["Profiles"] = ("Perfis", "Profiles"),
         ["GamePacks"] = ("GamePacks", "GamePacks"),
-        ["Scripts"] = ("Scripts", "Script Manager"),
+        ["Scripts"] = ("Script Studio", "Script Studio"),
         ["Monitor"] = ("Monitor", "Device Monitor"),
         ["Performance"] = ("Desempenho", "Performance"),
         ["Settings"] = ("Configurações", "Settings"),

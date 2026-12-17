@@ -4,6 +4,7 @@ using Zeus.Core.Logging;
 using Zeus.Core.Modules;
 using Zeus.Devices;
 using Zeus.Input;
+using Zeus.Scripts;
 
 namespace Zeus.Desktop.Services;
 
@@ -19,6 +20,7 @@ public sealed class ZeusRuntime : IAsyncDisposable
     public ModuleHost Modules { get; }
     public InputEngine Input { get; } = new();
     public DeviceManager DeviceManager { get; }
+    public ScriptStudio Scripts { get; } = new();
 
     public ZeusRuntime()
     {
@@ -41,7 +43,7 @@ public sealed class ZeusRuntime : IAsyncDisposable
         Modules.Register(new PlannedModule("zeus.sensitivity", "Sensitivity Engine", 5));
         Modules.Register(new PlannedModule("zeus.calibration", "Input Calibration Engine", 5));
         Modules.Register(new PlannedModule("zeus.profiles", "Profile Manager", 6));
-        Modules.Register(new PlannedModule("zeus.scripts", "Script Engine", 7));
+        Modules.Register(Scripts);
         Modules.Register(new PlannedModule("zeus.gamepacks", "GamePack Manager", 8));
         Modules.Register(new PlannedModule("zeus.monitor", "Device Monitor", 9, "zeus.input"));
     }

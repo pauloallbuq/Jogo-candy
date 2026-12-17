@@ -13,5 +13,12 @@
     <ProjectReference Include="..\Zeus.Core\Zeus.Core.csproj" />
     <ProjectReference Include="..\Zeus.Input\Zeus.Input.csproj" />
     <ProjectReference Include="..\Zeus.Devices\Zeus.Devices.csproj" />
+    <ProjectReference Include="..\Zeus.Scripts\Zeus.Scripts.csproj" />
+    <!-- The sandbox child process; referenced so Zeus.ScriptHost(.exe) is deployed next to ZEUS.exe. -->
+    <ProjectReference Include="..\Zeus.ScriptHost\Zeus.ScriptHost.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Code editor control (MIT): syntax highlighting, line numbers, undo history, completion window. -->
+    <PackageReference Include="AvalonEdit" Version="6.3.1.120" />
   </ItemGroup>
 </Project>

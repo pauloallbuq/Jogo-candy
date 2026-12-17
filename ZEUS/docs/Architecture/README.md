@@ -66,8 +66,19 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
 | 4 | Virtual Controller Engine (opcional) | Pendente |
 | 5 | Sensitivity + Calibration | Pendente |
 | 6 | Profile Manager | Pendente |
-| 7 | Script Engine | Pendente |
+| 7 | Script Studio (importação, análise, conversão GPC → ZEUS IR, módulos, biblioteca, sandbox) | **Concluída** (execução no controle virtual depende da Fase 4) |
 | 8 | GamePack Manager | Pendente |
 | 9 | Device Monitor + medição de latência | Pendente |
 | 10 | Perfil Fortnite (somente KB&M) | Pendente |
 | 11 | Testes de estabilidade, otimização, instalador | Pendente |
+
+## Script Studio (Fase 7)
+
+`Zeus.Scripts` (módulo `zeus.scripts`) e `Zeus.ScriptHost` (processo do sandbox). Ver `src/Zeus.Scripts/README.md`.
+
+- Usa os serviços do Core: logger, EventBus (`ScriptImported`, `ScriptModuleGenerated`), `AppPaths.Scripts` e `JsonFileStore`.
+- Código importado **nunca** é executado no processo do ZEUS: o `SandboxRunner` serializa o ZEUS IR para o
+  `Zeus.ScriptHost` via stdin/stdout, com timeout, limite de memória (GC hard limit + Job Object no Windows), diretório temporário e
+  ambiente mínimo.
+- Interface: seção **Script Studio** (Importar, Editor, Analisador, Funções, Parâmetros, Conversor, Módulo, Biblioteca, Sandbox,
+  Histórico). O editor usa AvalonEdit (MIT).

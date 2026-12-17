@@ -20,7 +20,7 @@ public partial class MainWindow : Window
         new("Calibration", 5, null),
         new("Profiles", 6, null),
         new("GamePacks", 8, null),
-        new("Scripts", 7, null),
+        new("Scripts", 0, () => new ScriptStudioView()),
         new("Monitor", 9, null),
         new("Performance", 0, () => new PerformanceView()),
         new("Settings", 0, () => new SettingsView()),
