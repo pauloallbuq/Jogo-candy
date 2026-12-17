@@ -14,6 +14,10 @@
     <ProjectReference Include="..\Zeus.Input\Zeus.Input.csproj" />
     <ProjectReference Include="..\Zeus.Devices\Zeus.Devices.csproj" />
     <ProjectReference Include="..\Zeus.Scripts\Zeus.Scripts.csproj" />
+    <ProjectReference Include="..\Zeus.Sensitivity\Zeus.Sensitivity.csproj" />
+    <ProjectReference Include="..\Zeus.Calibration\Zeus.Calibration.csproj" />
+    <ProjectReference Include="..\Zeus.KeyboardMouse\Zeus.KeyboardMouse.csproj" />
+    <ProjectReference Include="..\Zeus.Controller\Zeus.Controller.csproj" />
     <!-- The sandbox child process; referenced so Zeus.ScriptHost(.exe) is deployed next to ZEUS.exe. -->
     <ProjectReference Include="..\Zeus.ScriptHost\Zeus.ScriptHost.csproj" />
   </ItemGroup>

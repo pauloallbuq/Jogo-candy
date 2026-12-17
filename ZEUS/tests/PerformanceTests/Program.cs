@@ -3,6 +3,11 @@ using Zeus.Core.Events;
 using Zeus.Core.Logging;
 using Zeus.Input;
 using Zeus.Input.Pipeline;
+using Zeus.Calibration;
+using Zeus.Controller;
+using Zeus.Input.Translation;
+using Zeus.KeyboardMouse;
+using Zeus.Sensitivity;
 
 // Micro-benchmarks. Numbers are measured on the machine running this program.
 // They cover ZEUS internals only — not USB, OS or game latency.
@@ -64,4 +69,37 @@ foreach (var (label, spin) in new[] { ("spin+block (default)", 200), ("block onl
     var s = p.Latency.GetStats();
     Console.WriteLine($"Pipeline latency @8 kHz [{label,-20}]: p50 {s.P50Us,5:F0} µs  p95 {s.P95Us,5:F0} µs  p99 {s.P99Us,5:F0} µs  max {s.MaxUs,6:F0} µs  (n={s.Count})");
 }
+// --- Virtual controller output loop: achieved rate, deviation from the period, frame build time ---
+// The pad is a no-op sink, so this measures the ZEUS loop only (not the ViGEm driver). One warm-up run first:
+// the first seconds of a process include JIT compilation and show larger deviations.
+{
+    var input = new InputEngine();
+    var sens = new SensitivityEngine();
+    var kbm = new KbmEngine(input, sens);
+    var cal = new CalibrationEngine(input);
+    foreach (var (hz, seconds, warmup) in new[] { (1000, 2, true), (125, 5, false), (250, 5, false), (500, 5, false), (1000, 5, false) })
+    {
+        var vc = new VirtualControllerEngine(input, kbm, sens, cal, new NullPadFactory(), new NoForegroundProcess());
+        vc.Apply(new ControllerSettings { RateHz = hz });
+        vc.Enable();
+        Thread.Sleep(seconds * 1000);
+        var s = vc.Stats();
+        vc.Disable();
+        if (warmup) continue;
+        Console.WriteLine($"Controller loop @{hz,4} Hz: achieved {s.AchievedHz,7:F1} Hz  period deviation p50 {s.Jitter.P50Us,4:F0} µs  p99 {s.Jitter.P99Us,5:F0} µs  max {s.Jitter.MaxUs,5:F0} µs  frame build p99 {s.BuildTime.P99Us,4:F1} µs  (n={s.Reports})");
+    }
+}
 GC.KeepAlive(sink);
+
+sealed class NullPad : IVirtualPad
+{
+    public string Name => "null";
+    public void Submit(in GamepadState state) { }
+    public void Dispose() { }
+}
+
+sealed class NullPadFactory : IVirtualPadFactory
+{
+    public DriverStatus Probe() => new(DriverState.Available, "null sink");
+    public IVirtualPad Create() => new NullPad();
+}

@@ -28,6 +28,10 @@
     <ProjectReference Include="..\..\src\Zeus.Input\Zeus.Input.csproj" />
     <ProjectReference Include="..\..\src\Zeus.Devices\Zeus.Devices.csproj" />
     <ProjectReference Include="..\..\src\Zeus.Scripts\Zeus.Scripts.csproj" />
+    <ProjectReference Include="..\..\src\Zeus.Sensitivity\Zeus.Sensitivity.csproj" />
+    <ProjectReference Include="..\..\src\Zeus.Calibration\Zeus.Calibration.csproj" />
+    <ProjectReference Include="..\..\src\Zeus.KeyboardMouse\Zeus.KeyboardMouse.csproj" />
+    <ProjectReference Include="..\..\src\Zeus.Controller\Zeus.Controller.csproj" />
     <ProjectReference Include="..\..\src\Zeus.ScriptHost\Zeus.ScriptHost.csproj" />
   </ItemGroup>
 

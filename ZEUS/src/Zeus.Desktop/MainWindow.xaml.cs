@@ -1,3 +1,4 @@
+using Zeus.Desktop.Views.Input;
 using System.Windows;
 using System.Windows.Controls;
 using Zeus.Desktop.Services;
@@ -14,10 +15,10 @@ public partial class MainWindow : Window
     [
         new("Dashboard", 0, () => new DashboardView()),
         new("DeviceManager", 0, () => new DeviceManagerView()),
-        new("KeyboardMouse", 3, null),
-        new("VirtualController", 4, null),
-        new("Sensitivity", 5, null),
-        new("Calibration", 5, null),
+        new("KeyboardMouse", 0, () => new KeyboardMouseView()),
+        new("VirtualController", 0, () => new VirtualControllerView()),
+        new("Sensitivity", 0, () => new SensitivityView()),
+        new("Calibration", 0, () => new CalibrationView()),
         new("Profiles", 6, null),
         new("GamePacks", 8, null),
         new("Scripts", 0, () => new ScriptStudioView()),

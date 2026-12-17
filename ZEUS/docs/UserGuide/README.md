@@ -1,4 +1,4 @@
-# Guia do usuário (Fases 1, 2 e 7)
+# Guia do usuário (Fases 1, 2, 3, 4, 5 e 7)
 
 - **Dashboard**: estado real de cada módulo (`Running`, `Faulted`, `NotImplemented — Fase N`), CPU e memória do processo, últimas entradas de log.
 - **Device Manager**: teclados, mouses e controles XInput detectados, com estado, VID:PID, número de eventos, último evento e reconexões. Marque/desmarque **Ativo** para o ZEUS ignorar um dispositivo; edite o nome para dar um apelido.
@@ -6,6 +6,21 @@
 - **Performance**: CPU, working set, heap, threads, coletas de GC (atualização a cada 0,5 s).
 - **Settings**: idioma PT/EN, tema escuro/claro, iniciar com o Windows, iniciar minimizado.
 - **Logs**: log ao vivo, exportação para .txt, abrir pasta de logs.
+- **Keyboard & Mouse** (Fase 3): perfis (novo, duplicar, renomear, excluir); tabela de mapeamentos — *Adicionar* e
+  *Trocar origem* esperam você pressionar a tecla/botão/roda; destino, intensidade e modo (Hold/Toggle) editáveis; *Restaurar
+  layout padrão*; *Salvar e aplicar*. Defina a tecla global que liga/desliga o controle virtual (padrão *Pause*). O painel
+  *Ao vivo* mostra as teclas pressionadas e o controle resultante. O jogo continua recebendo teclado e mouse normalmente.
+- **Virtual Controller** (Fase 4): estado do driver (com *Verificar novamente* e link do ViGEmBus), origem (KB&M, controle
+  físico ou ambos), controle físico, taxa (125–1000 Hz), *Ligar/Desligar*. Mostra a taxa obtida, o desvio do período e o
+  quadro enviado. Em Fortnite, Call of Duty, Apex Legends e Rainbow Six Siege a saída fica pausada (estado neutro); adicione
+  outros executáveis na lista. Sempre desligado quando o ZEUS abre.
+- **Sensitivity** (Fase 5): mouse → analógico direito (velocidade p/ deflexão total, multiplicadores X/Y, janela,
+  suavização, anti-deadzone, saída máxima, inversão, curva com pré-visualização), analógicos esquerdo/direito e gatilhos do
+  controle físico; *Aplicar e salvar*, *Descartar*, *Restaurar padrões*. Calculadora de eDPI, cm/360° e conversão de
+  sensibilidade entre DPIs/jogos (informe o *yaw* do jogo).
+- **Calibration** (Fase 5): leitura bruta ao vivo do controle; assistente do analógico (3 s em repouso → girar até ≥ 50 % de
+  cobertura → Concluir → *Salvar* e/ou *Aplicar deadzones na Sensibilidade*); assistente do gatilho; DPI real do mouse com
+  régua (várias medições, média e desvio); taxa de envio do mouse (3 s); lista de calibrações salvas com *Esquecer*.
 - Demais seções exibem a fase em que serão entregues; não mostram dados simulados.
 
 ## Script Studio (Fase 7)
@@ -30,5 +45,5 @@
 10. **Histórico**: versões salvas (abrir/restaurar), atividade e versões do módulo.
 
 Limites: scripts com automação de combate (anti-recoil, rapid fire, drop shot, aim assist…) são analisados, mas sua conversão é
-bloqueada. Comandos do hardware Cronus (OLED, LED, slots…) são omitidos. Módulos ainda não controlam um controle virtual: isso
-chega com a Fase 4.
+bloqueada. Comandos do hardware Cronus (OLED, LED, slots…) são omitidos. Módulos de script ainda não são executados no controle
+virtual (a ligação Script → saída fica para uma fase seguinte).

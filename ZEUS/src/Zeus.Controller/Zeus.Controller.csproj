@@ -2,12 +2,22 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Zeus.Core\Zeus.Core.csproj" />
+    <ProjectReference Include="..\Zeus.Input\Zeus.Input.csproj" />
+    <ProjectReference Include="..\Zeus.Sensitivity\Zeus.Sensitivity.csproj" />
+    <ProjectReference Include="..\Zeus.KeyboardMouse\Zeus.KeyboardMouse.csproj" />
+    <ProjectReference Include="..\Zeus.Calibration\Zeus.Calibration.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Client for the ViGEmBus virtual gamepad driver (MIT). The driver itself is installed separately by the user. -->
+    <PackageReference Include="Nefarius.ViGEm.Client" Version="1.21.256" />
   </ItemGroup>
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
 
 </Project>

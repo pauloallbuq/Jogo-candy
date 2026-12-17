@@ -2,6 +2,36 @@
 
 Fase 1: API interna do Core — ver `src/Zeus.Core/README.md` e os contratos de entrada em `src/Zeus.Input/InputContracts.cs`.
 
+## Entrada e controle virtual (Fases 3–5)
+
+```csharp
+// Sensibilidade
+runtime.Sensitivity.Apply(new SensitivitySettings { RightStick = new StickSettings { InnerDeadzone = 0.06 } }); // valida e salva
+double cm = SensitivityCalculator.CmPer360(dpi: 800, sensitivity: 0.1, yaw: 0.022);
+
+// Teclado e mouse
+var kbm = runtime.Kbm;                                   // "zeus.kbm", também é um IInputStage
+kbm.Apply(settings);                                     // KbmSettings { ActiveProfile, Profiles, OutputToggleKey, WheelPulseMs }
+kbm.CaptureNext(src => ...);                             // próxima tecla/botão/roda pressionada
+GamepadState frame = kbm.Compose(dtSeconds);             // estado de controle a partir de KB&M
+
+// Calibração (somente medição)
+var stick = runtime.Calibration.BeginStick(padId, StickSide.Left);
+runtime.Calibration.Sync(() => { stick.BeginRange(); return 0; });
+StickCalibration r = runtime.Calibration.Sync(stick.Finish);
+runtime.Calibration.Save(padId, c => c.LeftStick = r);
+
+// Controle virtual (opcional, começa desligado)
+var vc = runtime.Controller;                             // "zeus.controller"
+DriverStatus d = vc.RefreshDriver();                     // Available / NotInstalled / Unsupported / Error
+vc.Apply(new ControllerSettings { Source = ControllerSource.Both, PhysicalDeviceId = padId, RateHz = 500 });
+vc.Enable();                                             // InvalidOperationException se o driver não estiver disponível
+ControllerStats s = vc.Stats();                          // estado, jogo que pausou, relatórios, Hz, desvio, montagem
+vc.Disable();
+```
+
+Backends de saída implementam `IVirtualPadFactory { Probe(); Create(); }` e `IVirtualPad { Submit(in GamepadState) }`.
+
 ## Script Studio (Fase 7)
 
 ```csharp

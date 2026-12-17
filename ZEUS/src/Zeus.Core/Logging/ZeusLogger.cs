@@ -33,6 +33,7 @@ public sealed class ZeusLogger
     }
 }
 
+/// <summary>Logger bound to a source name. A default instance (module not started) discards messages.</summary>
 public readonly struct SourceLogger
 {
     private readonly ZeusLogger _logger;
@@ -40,8 +41,8 @@ public readonly struct SourceLogger
 
     internal SourceLogger(ZeusLogger logger, string source) { _logger = logger; Source = source; }
 
-    public void Debug(string m) => _logger.Log(LogLevel.Debug, Source, m);
-    public void Info(string m) => _logger.Log(LogLevel.Info, Source, m);
-    public void Warn(string m, Exception? ex = null) => _logger.Log(LogLevel.Warning, Source, m, ex);
-    public void Error(string m, Exception? ex = null) => _logger.Log(LogLevel.Error, Source, m, ex);
+    public void Debug(string m) => _logger?.Log(LogLevel.Debug, Source, m);
+    public void Info(string m) => _logger?.Log(LogLevel.Info, Source, m);
+    public void Warn(string m, Exception? ex = null) => _logger?.Log(LogLevel.Warning, Source, m, ex);
+    public void Error(string m, Exception? ex = null) => _logger?.Log(LogLevel.Error, Source, m, ex);
 }

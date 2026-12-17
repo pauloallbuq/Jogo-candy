@@ -3,8 +3,12 @@ using Zeus.Core.Events;
 using Zeus.Core.Logging;
 using Zeus.Core.Modules;
 using Zeus.Devices;
+using Zeus.Calibration;
+using Zeus.Controller;
 using Zeus.Input;
+using Zeus.KeyboardMouse;
 using Zeus.Scripts;
+using Zeus.Sensitivity;
 
 namespace Zeus.Desktop.Services;
 
@@ -21,6 +25,10 @@ public sealed class ZeusRuntime : IAsyncDisposable
     public InputEngine Input { get; } = new();
     public DeviceManager DeviceManager { get; }
     public ScriptStudio Scripts { get; } = new();
+    public SensitivityEngine Sensitivity { get; } = new();
+    public KbmEngine Kbm { get; }
+    public CalibrationEngine Calibration { get; }
+    public VirtualControllerEngine Controller { get; }
 
     public ZeusRuntime()
     {
@@ -38,10 +46,13 @@ public sealed class ZeusRuntime : IAsyncDisposable
         DeviceManager = new DeviceManager(Input);
         Modules.Register(Input);
         Modules.Register(DeviceManager);
-        Modules.Register(new PlannedModule("zeus.kbm", "Keyboard & Mouse Engine", 3, "zeus.input"));
-        Modules.Register(new PlannedModule("zeus.controller", "Virtual Controller Engine", 4));
-        Modules.Register(new PlannedModule("zeus.sensitivity", "Sensitivity Engine", 5));
-        Modules.Register(new PlannedModule("zeus.calibration", "Input Calibration Engine", 5));
+        Kbm = new KbmEngine(Input, Sensitivity);
+        Calibration = new CalibrationEngine(Input);
+        Controller = new VirtualControllerEngine(Input, Kbm, Sensitivity, Calibration);
+        Modules.Register(Sensitivity);
+        Modules.Register(Kbm);
+        Modules.Register(Calibration);
+        Modules.Register(Controller);
         Modules.Register(new PlannedModule("zeus.profiles", "Profile Manager", 6));
         Modules.Register(Scripts);
         Modules.Register(new PlannedModule("zeus.gamepacks", "GamePack Manager", 8));
@@ -54,6 +65,8 @@ public sealed class ZeusRuntime : IAsyncDisposable
     {
         await Modules.StopAllAsync();
         Logger.For("ZEUS").Info("Shutdown.");
+        Controller.Dispose();
+        Calibration.Dispose();
         Input.Dispose();
         await FileLog.DisposeAsync();
     }

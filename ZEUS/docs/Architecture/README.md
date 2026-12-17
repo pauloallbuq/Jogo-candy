@@ -39,10 +39,11 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
 
 ## Riscos técnicos
 
-1. **Driver de controle virtual (Fase 4).** O ViGEmBus, a opção histórica, foi descontinuado pelo autor e não recebe mais
-   manutenção. Alternativas exigem driver próprio assinado (custo de certificado EV + assinatura da Microsoft) ou aceitar
-   uma dependência sem manutenção. Decisão será tomada no início da Fase 4, com verificação atualizada. O módulo é **opcional**:
-   o ZEUS funciona sem ele.
+1. **Driver de controle virtual (Fase 4).** Decisão: **ViGEmBus** via `Nefarius.ViGEm.Client` 1.21.256 (MIT). O ViGEmBus
+   foi descontinuado pelo autor em 2023, mas é o único driver de controle virtual assinado e amplamente instalado. Driver
+   próprio exigiria certificado EV + assinatura da Microsoft. Mitigações: o módulo é **opcional** e começa desligado; a
+   ausência do driver é detectada (`Probe`) e mostrada com link; o backend fica atrás de `IVirtualPadFactory`, então pode
+   ser trocado sem mudar o resto. O ZEUS funciona sem ele.
 2. **Políticas de jogos e anticheat.** Fortnite (Epic) e outros jogos proíbem dispositivos/softwares que fazem teclado e mouse
    se passarem por controle, e automação de mira/recuo. Por isso: (a) não haverá compensação automática de recuo,
    automação de combate nem evasão de anticheat; (b) o perfil Fortnite (Fase 10) configura apenas teclado/mouse e não usa
@@ -62,15 +63,29 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
 |---|---|---|
 | 1 | Arquitetura, estrutura, Core, shell da interface | **Concluída** |
 | 2 | Input Engine + Device Manager | **Concluída** (controles não-XInput pendentes) |
-| 3 | Keyboard & Mouse Engine | Pendente |
-| 4 | Virtual Controller Engine (opcional) | Pendente |
-| 5 | Sensitivity + Calibration | Pendente |
+| 3 | Keyboard & Mouse Engine | **Concluída** (lê KB&M; não bloqueia a entrada original) |
+| 4 | Virtual Controller Engine (opcional) | **Concluída** (ViGEmBus; não executado em Windows real neste ambiente) |
+| 5 | Sensitivity + Calibration | **Concluída** (somente medição/curvas; sem compensação de recuo) |
 | 6 | Profile Manager | Pendente |
 | 7 | Script Studio (importação, análise, conversão GPC → ZEUS IR, módulos, biblioteca, sandbox) | **Concluída** (execução no controle virtual depende da Fase 4) |
 | 8 | GamePack Manager | Pendente |
 | 9 | Device Monitor + medição de latência | Pendente |
 | 10 | Perfil Fortnite (somente KB&M) | Pendente |
 | 11 | Testes de estabilidade, otimização, instalador | Pendente |
+
+## Entrada → controle virtual (Fases 3–5)
+
+```
+Raw Input/XInput ─► InputPipeline ─► GamepadStateTracker (controle físico) ─┐
+                                 └─► KbmEngine (bindings, toggle, captura)   │
+                                                                             ▼
+ thread "ZEUS.VirtualController" (125–1000 Hz): KbmEngine.Compose + Shape(físico, Calibração, Sensibilidade) → Merge
+                                   → GameGuard (jogo bloqueado em 1º plano? → neutro) → IVirtualPad.Submit (ViGEm)
+```
+
+- `Zeus.Sensitivity`: curvas, deadzones, mouse → analógico, calculadora. `Zeus.Calibration`: medições por dispositivo.
+- O KB&M é lido em paralelo: o jogo também recebe o teclado/mouse originais (sem supressão nem injeção).
+- Medição do loop de saída: `tests/PerformanceTests` e `docs/Performance.md`.
 
 ## Script Studio (Fase 7)
 
