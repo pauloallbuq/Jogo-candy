@@ -1,0 +1,38 @@
+<UserControl x:Class="Zeus.Desktop.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <TextBlock Text="Dashboard" Style="{StaticResource H1}"/>
+            <WrapPanel>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="ESTADO ZEUS" Style="{StaticResource Label}"/><TextBlock x:Name="Overall" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="CPU (PROCESSO)" Style="{StaticResource Label}"/><TextBlock x:Name="Cpu" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="MEMÓRIA" Style="{StaticResource Label}"/><TextBlock x:Name="Ram" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="PERFIL ATIVO" Style="{StaticResource Label}"/><TextBlock x:Name="Profile" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="LATÊNCIA DE ENTRADA" Style="{StaticResource Label}"/><TextBlock x:Name="Latency" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+            </WrapPanel>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="MÓDULOS" Style="{StaticResource Label}" Margin="0,0,0,8"/>
+                    <ItemsControl x:Name="ModuleList"/>
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="ÚLTIMAS ATIVIDADES / ALERTAS" Style="{StaticResource Label}" Margin="0,0,0,8"/>
+                    <ItemsControl x:Name="Activity" FontFamily="Consolas" FontSize="12"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

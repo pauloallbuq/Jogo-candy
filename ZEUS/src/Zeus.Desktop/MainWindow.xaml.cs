@@ -1,0 +1,59 @@
+using System.Windows;
+using System.Windows.Controls;
+using Zeus.Desktop.Services;
+using Zeus.Desktop.Views;
+
+namespace Zeus.Desktop;
+
+public partial class MainWindow : Window
+{
+    private sealed record Page(string Key, int Phase, Func<FrameworkElement>? Factory);
+
+    // The 13 sections requested. Phase = when the section becomes functional (0 = available now).
+    private static readonly Page[] Pages =
+    [
+        new("Dashboard", 0, () => new DashboardView()),
+        new("DeviceManager", 2, null),
+        new("KeyboardMouse", 3, null),
+        new("VirtualController", 4, null),
+        new("Sensitivity", 5, null),
+        new("Calibration", 5, null),
+        new("Profiles", 6, null),
+        new("GamePacks", 8, null),
+        new("Scripts", 7, null),
+        new("Monitor", 9, null),
+        new("Performance", 0, () => new PerformanceView()),
+        new("Settings", 0, () => new SettingsView()),
+        new("Logs", 0, () => new LogsView()),
+    ];
+
+    private readonly Dictionary<string, FrameworkElement> _cache = new();
+
+    public MainWindow()
+    {
+        InitializeComponent();
+        BuildNav();
+        Nav.SelectedIndex = 0;
+    }
+
+    public void BuildNav()
+    {
+        int sel = Math.Max(Nav.SelectedIndex, 0);
+        Nav.Items.Clear();
+        _cache.Clear();
+        for (int i = 0; i < Pages.Length; i++)
+            Nav.Items.Add(new ListBoxItem { Content = $"{i + 1,2}.  {Strings.Get(Pages[i].Key)}", Tag = Pages[i] });
+        Nav.SelectedIndex = sel;
+    }
+
+    private void Nav_SelectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (Nav.SelectedItem is not ListBoxItem { Tag: Page p }) return;
+        if (!_cache.TryGetValue(p.Key, out var view))
+        {
+            view = p.Factory?.Invoke() ?? new PlannedView(Strings.Get(p.Key), p.Phase);
+            _cache[p.Key] = view;
+        }
+        Host.Content = view;
+    }
+}
