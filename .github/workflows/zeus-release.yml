@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     tags: ['zeus-v*']
+    paths: ['ZEUS/installer/**', '.github/workflows/zeus-release.yml']
 jobs:
   installer:
     runs-on: windows-latest
