@@ -18,7 +18,13 @@
                     <StackPanel><TextBlock Text="PERFIL ATIVO" Style="{StaticResource Label}"/><TextBlock x:Name="Profile" Style="{StaticResource Value}"/></StackPanel>
                 </Border>
                 <Border Style="{StaticResource Card}" Width="200">
-                    <StackPanel><TextBlock Text="LATÊNCIA DE ENTRADA" Style="{StaticResource Label}"/><TextBlock x:Name="Latency" Style="{StaticResource Value}"/></StackPanel>
+                    <StackPanel><TextBlock Text="LATÊNCIA INTERNA p50 / p99" Style="{StaticResource Label}"/><TextBlock x:Name="Latency" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="DISPOSITIVOS CONECTADOS" Style="{StaticResource Label}"/><TextBlock x:Name="Devices" Style="{StaticResource Value}"/></StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}" Width="200">
+                    <StackPanel><TextBlock Text="EVENTOS / s" Style="{StaticResource Label}"/><TextBlock x:Name="Rate" Style="{StaticResource Value}"/></StackPanel>
                 </Border>
             </WrapPanel>
             <Border Style="{StaticResource Card}">

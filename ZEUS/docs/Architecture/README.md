@@ -52,7 +52,8 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
    e a máquina do desenvolvedor).
 4. **Latência.** O Windows não garante tempo real; a meta é medir (não estimar) a latência interna por evento e
    publicá-la no Device Monitor. Nenhum número de latência será divulgado sem medição.
-5. **Raw Input em segundo plano** exige `RIDEV_INPUTSINK` e uma janela própria; jogos com captura exclusiva podem
+5. **Controles não-XInput** (DualShock/DualSense/HID genérico) exigem leitura HID por modelo; ainda não suportados.
+6. **Raw Input em segundo plano** exige `RIDEV_INPUTSINK` e uma janela própria; jogos com captura exclusiva podem
    alterar o comportamento — testar por jogo.
 
 ## Plano de fases
@@ -60,7 +61,7 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
 | Fase | Entrega | Estado |
 |---|---|---|
 | 1 | Arquitetura, estrutura, Core, shell da interface | **Concluída** |
-| 2 | Input Engine + Device Manager | Pendente |
+| 2 | Input Engine + Device Manager | **Concluída** (controles não-XInput pendentes) |
 | 3 | Keyboard & Mouse Engine | Pendente |
 | 4 | Virtual Controller Engine (opcional) | Pendente |
 | 5 | Sensitivity + Calibration | Pendente |

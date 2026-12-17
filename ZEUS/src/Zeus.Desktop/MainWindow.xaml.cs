@@ -13,7 +13,7 @@ public partial class MainWindow : Window
     private static readonly Page[] Pages =
     [
         new("Dashboard", 0, () => new DashboardView()),
-        new("DeviceManager", 2, null),
+        new("DeviceManager", 0, () => new DeviceManagerView()),
         new("KeyboardMouse", 3, null),
         new("VirtualController", 4, null),
         new("Sensitivity", 5, null),

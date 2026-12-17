@@ -25,6 +25,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\Zeus.Core\Zeus.Core.csproj" />
     <ProjectReference Include="..\..\src\Zeus.Input\Zeus.Input.csproj" />
+    <ProjectReference Include="..\..\src\Zeus.Devices\Zeus.Devices.csproj" />
   </ItemGroup>
 
 </Project>

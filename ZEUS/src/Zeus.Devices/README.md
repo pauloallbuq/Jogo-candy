@@ -1,5 +1,8 @@
-# Zeus.Devices
+# Zeus.Devices — Device Manager
 
-Estado: **não implementado**. Projeto criado na Fase 1 apenas como parte da estrutura.
+Estado: **implementado (Fase 2)**. Módulo `zeus.devices`, depende de `zeus.input`.
 
-Fase 2 — Device Manager: enumeração, identificação (VID/PID), reconexão.
+- Apelido por dispositivo e ativar/desativar, salvos em `%APPDATA%\ZEUS\config\devices.json` (gravação atômica).
+- Dispositivo desativado é descartado no primeiro estágio do pipeline: os motores seguintes não recebem a entrada dele.
+  O Windows e os outros programas continuam recebendo normalmente (o ZEUS só lê).
+- Interface: página **Device Manager** (tabela com estado, VID:PID, eventos, último evento, número de conexões, origem).

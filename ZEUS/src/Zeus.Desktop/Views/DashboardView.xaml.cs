@@ -10,6 +10,8 @@ namespace Zeus.Desktop.Views;
 public partial class DashboardView : UserControl
 {
     private readonly ProcessMetrics _metrics = new();
+    private Zeus.Input.Pipeline.LatencyTracker.Histogram? _lastHist;
+    private long _lastProcessed;
     private readonly DispatcherTimer _timer = new() { Interval = TimeSpan.FromSeconds(1) };
 
     public DashboardView()
@@ -27,7 +29,16 @@ public partial class DashboardView : UserControl
         Cpu.Text = $"{s.CpuPercent:F1} %";
         Ram.Text = $"{s.WorkingSetBytes / 1024.0 / 1024.0:F0} MB";
         Profile.Text = rt.Settings.Current.ActiveProfileId ?? "—";
-        Latency.Text = "— (Fase 2)"; // real measurement arrives with the Input Engine; never a fabricated number
+        // Latency over the last refresh interval, measured on real events. No events → no number.
+        var input = rt.Input;
+        var hist = input.Pipeline.Latency.Capture();
+        var interval = _lastHist is null ? hist.ToStats() : hist.Since(_lastHist);
+        _lastHist = hist;
+        Latency.Text = interval.Count == 0 ? "—" : $"{interval.P50Us:F0} / {interval.P99Us:F0} µs";
+        long processed = input.Pipeline.Processed;
+        Rate.Text = $"{processed - _lastProcessed:N0}";
+        _lastProcessed = processed;
+        Devices.Text = input.Devices.ConnectedCount.ToString();
 
         var statuses = rt.Modules.GetStatuses();
         int running = statuses.Count(m => m.State == ModuleState.Running);

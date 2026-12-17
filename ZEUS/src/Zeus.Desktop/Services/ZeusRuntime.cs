@@ -2,6 +2,8 @@ using Zeus.Core.Configuration;
 using Zeus.Core.Events;
 using Zeus.Core.Logging;
 using Zeus.Core.Modules;
+using Zeus.Devices;
+using Zeus.Input;
 
 namespace Zeus.Desktop.Services;
 
@@ -15,6 +17,8 @@ public sealed class ZeusRuntime : IAsyncDisposable
     public EventBus Events { get; } = new();
     public SettingsStore Settings { get; }
     public ModuleHost Modules { get; }
+    public InputEngine Input { get; } = new();
+    public DeviceManager DeviceManager { get; }
 
     public ZeusRuntime()
     {
@@ -29,8 +33,9 @@ public sealed class ZeusRuntime : IAsyncDisposable
         Modules = new ModuleHost(Logger, Events, Paths);
 
         // Engines by phase. PlannedModule entries are swapped for the real implementation as each phase lands.
-        Modules.Register(new PlannedModule("zeus.input", "Input Engine", 2));
-        Modules.Register(new PlannedModule("zeus.devices", "Device Manager", 2, "zeus.input"));
+        DeviceManager = new DeviceManager(Input);
+        Modules.Register(Input);
+        Modules.Register(DeviceManager);
         Modules.Register(new PlannedModule("zeus.kbm", "Keyboard & Mouse Engine", 3, "zeus.input"));
         Modules.Register(new PlannedModule("zeus.controller", "Virtual Controller Engine", 4));
         Modules.Register(new PlannedModule("zeus.sensitivity", "Sensitivity Engine", 5));
@@ -47,6 +52,7 @@ public sealed class ZeusRuntime : IAsyncDisposable
     {
         await Modules.StopAllAsync();
         Logger.For("ZEUS").Info("Shutdown.");
+        Input.Dispose();
         await FileLog.DisposeAsync();
     }
 }
