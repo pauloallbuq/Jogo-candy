@@ -1,5 +1,14 @@
 # Instalação / Build
 
+## Instalador
+
+- GitHub Actions → workflow **ZEUS installer** (manual ou tag `zeus-v*`) → artefato `ZEUS-Setup-<versão>-x64.exe`.
+- Local (Windows, .NET 8 SDK, Inno Setup 6): `pwsh installer/build.ps1` (gera `artifacts/ZEUS-Setup-*.exe`).
+- O instalador é self-contained (não precisa do .NET instalado), cria atalhos e, na desinstalação, pergunta se apaga
+  `%APPDATA%\ZEUS`.
+
+## Build manual
+
 Requisitos: Windows 10/11, .NET 8 SDK (x64).
 
 ```powershell

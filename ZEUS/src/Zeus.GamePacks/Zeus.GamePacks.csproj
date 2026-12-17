@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Zeus.Core\Zeus.Core.csproj" />
+    <ProjectReference Include="..\Zeus.Profiles\Zeus.Profiles.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

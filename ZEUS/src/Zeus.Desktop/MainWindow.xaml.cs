@@ -1,4 +1,5 @@
 using Zeus.Desktop.Views.Input;
+using Zeus.Desktop.Views.Manage;
 using System.Windows;
 using System.Windows.Controls;
 using Zeus.Desktop.Services;
@@ -19,10 +20,10 @@ public partial class MainWindow : Window
         new("VirtualController", 0, () => new VirtualControllerView()),
         new("Sensitivity", 0, () => new SensitivityView()),
         new("Calibration", 0, () => new CalibrationView()),
-        new("Profiles", 6, null),
-        new("GamePacks", 8, null),
+        new("Profiles", 0, () => new ProfilesView()),
+        new("GamePacks", 0, () => new GamePacksView()),
         new("Scripts", 0, () => new ScriptStudioView()),
-        new("Monitor", 9, null),
+        new("Monitor", 0, () => new MonitorView()),
         new("Performance", 0, () => new PerformanceView()),
         new("Settings", 0, () => new SettingsView()),
         new("Logs", 0, () => new LogsView()),

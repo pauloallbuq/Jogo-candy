@@ -5,6 +5,9 @@ using Zeus.Core.Modules;
 using Zeus.Devices;
 using Zeus.Calibration;
 using Zeus.Controller;
+using Zeus.GamePacks;
+using Zeus.Monitor;
+using Zeus.Profiles;
 using Zeus.Input;
 using Zeus.KeyboardMouse;
 using Zeus.Scripts;
@@ -29,6 +32,9 @@ public sealed class ZeusRuntime : IAsyncDisposable
     public KbmEngine Kbm { get; }
     public CalibrationEngine Calibration { get; }
     public VirtualControllerEngine Controller { get; }
+    public ProfileManager Profiles { get; }
+    public GamePackManager GamePacks { get; }
+    public DeviceMonitor Monitor { get; }
 
     public ZeusRuntime()
     {
@@ -42,7 +48,7 @@ public sealed class ZeusRuntime : IAsyncDisposable
         Events.HandlerFailed += (t, ex) => Logger.Log(LogLevel.Error, "EventBus", $"Handler for {t.Name} failed.", ex);
         Modules = new ModuleHost(Logger, Events, Paths);
 
-        // Engines by phase. PlannedModule entries are swapped for the real implementation as each phase lands.
+        // Engines (registration order does not matter: ModuleHost resolves DependsOn).
         DeviceManager = new DeviceManager(Input);
         Modules.Register(Input);
         Modules.Register(DeviceManager);
@@ -53,10 +59,13 @@ public sealed class ZeusRuntime : IAsyncDisposable
         Modules.Register(Kbm);
         Modules.Register(Calibration);
         Modules.Register(Controller);
-        Modules.Register(new PlannedModule("zeus.profiles", "Profile Manager", 6));
+        Profiles = new ProfileManager(Sensitivity, Kbm, Controller);
+        GamePacks = new GamePackManager(Profiles);
+        Monitor = new DeviceMonitor(Input, Controller, DeviceManager.DisplayNameFor);
+        Modules.Register(Profiles);
         Modules.Register(Scripts);
-        Modules.Register(new PlannedModule("zeus.gamepacks", "GamePack Manager", 8));
-        Modules.Register(new PlannedModule("zeus.monitor", "Device Monitor", 9, "zeus.input"));
+        Modules.Register(GamePacks);
+        Modules.Register(Monitor);
     }
 
     public Task StartAsync() => Modules.StartAllAsync();
@@ -65,6 +74,8 @@ public sealed class ZeusRuntime : IAsyncDisposable
     {
         await Modules.StopAllAsync();
         Logger.For("ZEUS").Info("Shutdown.");
+        Monitor.Dispose();
+        Profiles.Dispose();
         Controller.Dispose();
         Calibration.Dispose();
         Input.Dispose();

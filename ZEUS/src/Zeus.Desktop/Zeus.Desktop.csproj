@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
@@ -18,6 +18,9 @@
     <ProjectReference Include="..\Zeus.Calibration\Zeus.Calibration.csproj" />
     <ProjectReference Include="..\Zeus.KeyboardMouse\Zeus.KeyboardMouse.csproj" />
     <ProjectReference Include="..\Zeus.Controller\Zeus.Controller.csproj" />
+    <ProjectReference Include="..\Zeus.Profiles\Zeus.Profiles.csproj" />
+    <ProjectReference Include="..\Zeus.GamePacks\Zeus.GamePacks.csproj" />
+    <ProjectReference Include="..\Zeus.Monitor\Zeus.Monitor.csproj" />
     <!-- The sandbox child process; referenced so Zeus.ScriptHost(.exe) is deployed next to ZEUS.exe. -->
     <ProjectReference Include="..\Zeus.ScriptHost\Zeus.ScriptHost.csproj" />
   </ItemGroup>

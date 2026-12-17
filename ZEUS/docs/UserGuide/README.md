@@ -1,4 +1,4 @@
-# Guia do usuário (Fases 1, 2, 3, 4, 5 e 7)
+# Guia do usuário
 
 - **Dashboard**: estado real de cada módulo (`Running`, `Faulted`, `NotImplemented — Fase N`), CPU e memória do processo, últimas entradas de log.
 - **Device Manager**: teclados, mouses e controles XInput detectados, com estado, VID:PID, número de eventos, último evento e reconexões. Marque/desmarque **Ativo** para o ZEUS ignorar um dispositivo; edite o nome para dar um apelido.
@@ -21,7 +21,9 @@
 - **Calibration** (Fase 5): leitura bruta ao vivo do controle; assistente do analógico (3 s em repouso → girar até ≥ 50 % de
   cobertura → Concluir → *Salvar* e/ou *Aplicar deadzones na Sensibilidade*); assistente do gatilho; DPI real do mouse com
   régua (várias medições, média e desvio); taxa de envio do mouse (3 s); lista de calibrações salvas com *Esquecer*.
-- Demais seções exibem a fase em que serão entregues; não mostram dados simulados.
+- **Profiles**: salvar a configuração atual como perfil, ativar, renomear, duplicar, excluir, importar/exportar, troca automática por executável.
+- **GamePacks**: pacotes por jogo (interno: Fortnite — Teclado e Mouse); aplicar adiciona os perfis; instalar/exportar/remover.
+- **Monitor**: eventos/s por dispositivo, latência interna p99 dos últimos 2 min com gráfico, controle virtual, alertas e exportação CSV.
 
 ## Script Studio (Fase 7)
 

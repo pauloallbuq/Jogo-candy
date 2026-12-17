@@ -66,12 +66,12 @@ Cada `InputEvent` carrega o `Stopwatch` timestamp da captura, permitindo medir l
 | 3 | Keyboard & Mouse Engine | **Concluída** (lê KB&M; não bloqueia a entrada original) |
 | 4 | Virtual Controller Engine (opcional) | **Concluída** (ViGEmBus; não executado em Windows real neste ambiente) |
 | 5 | Sensitivity + Calibration | **Concluída** (somente medição/curvas; sem compensação de recuo) |
-| 6 | Profile Manager | Pendente |
+| 6 | Profile Manager | **Concluída** |
 | 7 | Script Studio (importação, análise, conversão GPC → ZEUS IR, módulos, biblioteca, sandbox) | **Concluída** (execução no controle virtual depende da Fase 4) |
-| 8 | GamePack Manager | Pendente |
-| 9 | Device Monitor + medição de latência | Pendente |
-| 10 | Perfil Fortnite (somente KB&M) | Pendente |
-| 11 | Testes de estabilidade, otimização, instalador | Pendente |
+| 8 | GamePack Manager | **Concluída** |
+| 9 | Device Monitor + medição de latência | **Concluída** |
+| 10 | Perfil Fortnite (somente KB&M) | **Concluída** (GamePack interno `zeus.fortnite`) |
+| 11 | Testes de estabilidade, otimização, instalador | **Em validação**: instalador (Inno Setup) e workflow prontos; falta rodar em Windows real |
 
 ## Entrada → controle virtual (Fases 3–5)
 
