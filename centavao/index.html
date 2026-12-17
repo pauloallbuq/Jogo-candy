@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centavão — simulador de leilão de centavos</title>
+<meta name="claude:search" content="Simulador interativo de leilão de centavos (penny auction) em português: o visitante dá lances de R$ 1,00 num videogame, vê o cronômetro reiniciar e outros participantes cobrirem cada lance. Ao final mostra a conta do leilão, quanto o site arrecadou e quais participantes eram robôs. Visual roxo e amarelo dentro de um celular, com moedas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6a85c,#1d1530);--wall:light-dark(#f08a3c,#120c22);--p:#6b3fd6;--pd:#4f2aa8;--pl:light-dark(#e6dcfb,#2b2148);--y:#ffd23f;--red:#e0353b;--grn:#1f9d55;--card:light-dark(#eef0f6,#1b1730);--ink:light-dark(#22183d,#f2edff);--mut:light-dark(#6c6488,#a99fcb)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,b,button,.f{font-family:Fredoka,Nunito,sans-serif}
+header{background:var(--p);color:#fff}
+.w{max-width:1240px;margin:auto;padding:0 20px}
+nav{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font:700 24px Fredoka,sans-serif}
+.coin{width:30px;height:30px;border-radius:50%;background:var(--y);display:grid;place-items:center;color:#3a2a00;font:700 15px Fredoka,sans-serif;flex:none}
+nav a{color:#fff;opacity:.85;text-decoration:none;margin-left:auto}nav a+a{margin-left:0}
+.hero{background:var(--wall);padding:36px 0 56px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px;align-items:center}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;color:#fff;text-shadow:0 3px 0 #0003}
+.lead{font-size:17px;max-width:34em;color:#fff}
+.pill{display:inline-flex;gap:10px;align-items:center;background:#16121f;color:#fff;border-radius:14px;padding:10px 16px;margin-top:10px}
+.pill small{display:block;font:700 11px Fredoka,sans-serif;opacity:.8}
+.pill b{font-size:24px}.pill.bad b{color:#ff6b6b}
+.phone{background:#141019;border-radius:42px;padding:12px;box-shadow:0 30px 60px #0005;max-width:400px;width:100%;margin:auto}
+.scr{background:var(--card);border-radius:32px;overflow:hidden;position:relative}
+.bar{background:var(--p);color:#fff;padding:12px 18px;display:flex;align-items:center;gap:8px;font:700 20px Fredoka,sans-serif}
+.bar span{margin-left:auto;font-size:13px;opacity:.8}
+.prod{display:flex;gap:14px;align-items:center;padding:16px 18px 6px}
+.prod svg{width:70px;flex:none}
+.prod h3{margin:0;font-size:20px}.prod p{margin:0;font-size:14px;color:var(--mut)}.live{color:var(--p);font:700 11px Fredoka,sans-serif}
+.body{padding:4px 18px 14px;position:relative}
+.lbl{font:600 12px Fredoka,sans-serif;color:var(--mut)}
+.price{font:700 46px/1.1 Fredoka,sans-serif;color:var(--p)}
+.inc{color:var(--grn);font-weight:800;font-size:14px;height:20px}
+.tm{display:flex;align-items:center;gap:14px}
+.tm b{font-size:32px}.tm div{flex:1;height:10px;background:var(--pl);border-radius:9px;overflow:hidden}
+.tm i{display:block;height:100%;background:var(--p);transition:width .25s linear}
+.act{display:flex;align-items:center;gap:14px;margin-top:12px}
+button{font-size:20px;border:0;border-radius:18px;cursor:pointer;min-height:48px}
+#bid{background:var(--p);color:#fff;padding:10px 28px;box-shadow:0 5px 0 var(--pd)}
+#bid:active{transform:translateY(3px);box-shadow:0 2px 0 var(--pd)}
+#bid:disabled{background:#b8b4c4;box-shadow:0 5px 0 #8d899a;cursor:default}
+button:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.cost{color:var(--red);font:700 18px/1 Fredoka,sans-serif}.cost small{display:block;font-size:12px;color:var(--mut)}
+.list{background:var(--pl);padding:12px 14px;min-height:232px}
+.row{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;font-weight:800;font-size:15px;animation:in .3s}
+.row:nth-child(odd){background:#6b3fd61f}
+.row em{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#8c83a8;color:#fff;font:600 12px Fredoka;flex:none}
+.row.me em{background:var(--grn)}.row.bot{background:#16121f;color:#fff}.row.bot em{background:#3d3654}
+.row span:last-child{margin-left:auto}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.stamp{position:absolute;inset:40px 10px auto;transform:rotate(-8deg);border:5px solid var(--red);color:var(--red);text-align:center;border-radius:12px;background:#fffd;padding:6px;font:700 34px/1.05 Fredoka,sans-serif;display:none}
+.stamp small{display:block;font-size:22px}
+.ended .stamp{display:block}
+.over{position:absolute;inset:0;background:var(--card);padding:22px 20px;display:none;flex-direction:column;gap:6px;overflow:auto}
+.over.on{display:flex}
+.over h3{margin:0;font-size:20px}.eq{font:700 20px Fredoka,sans-serif;text-align:right}
+.tot{border:3px solid var(--p);border-radius:14px;text-align:center;font:700 34px Fredoka,sans-serif;color:var(--p);padding:6px}
+.coins{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:6px}
+.coins i{aspect-ratio:1;border-radius:50%;background:var(--y);animation:in .4s both}
+.tip{background:#1f7a46;color:#fff;border-radius:14px;padding:10px 14px;font-weight:800}
+#again{background:var(--y);color:#3a2a00;padding:8px 22px;margin-top:6px}
+section{padding:56px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 24px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps div{background:var(--card);border-radius:20px;padding:20px}
+.steps b{font-size:34px;color:var(--p)}
+.steps p{margin:6px 0 0}
+.math{background:var(--p);color:#fff}
+.bars div{display:flex;gap:12px;align-items:center;margin:12px 0;font-weight:800}
+.bars span{width:9.5em;flex:none}.bars i{display:block;height:34px;border-radius:9px;background:var(--y)}.bars i.r{background:#ff8a8a}
+footer{background:#16121f;color:#cfc8e6;padding:28px 0;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><nav><div class="logo"><div class="coin">¢</div>Centavão</div><a href="#como">Como funciona</a><a href="#conta">A conta</a></nav></div></header>
+
+<div class="hero"><div class="w grid">
+  <div>
+    <h1>Videogame de R$ 4.000 por R$ 80? Faz a conta antes do lance.</h1>
+    <p class="lead">Simulador de leilão de centavos. Cada lance custa R$ 1,00, sobe o preço só R$ 0,01 e reinicia o relógio. Tente arrematar e veja quem realmente ganha. Dinheiro fictício.</p>
+    <div class="pill" id="pill"><div class="coin">¢</div><div><small>Você já gastou</small><b id="spent">R$ 0</b></div></div>
+  </div>
+
+  <div class="phone"><div class="scr" id="scr">
+    <div class="bar"><div class="coin">¢</div>CENTAVÃO<span id="clock">21:47</span></div>
+    <div class="prod">
+      <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="6" y="2" width="22" height="54" rx="3" fill="#1b1726"/><rect x="9" y="6" width="3" height="40" rx="1" fill="#3a3450"/><path d="M38 40q4-8 14-8h8q10 0 14 8l3 10q1 7-6 7-4 0-7-5H52q-3 5-7 5-7 0-6-7z" fill="#1b1726"/><circle cx="66" cy="42" r="2" fill="#6b3fd6"/><rect x="46" y="40" width="6" height="2" fill="#555"/><rect x="48" y="38" width="2" height="6" fill="#555"/></svg>
+      <div><h3>Videogame</h3><p>de R$ 4.000,00</p><div class="live">LEILÃO AO VIVO</div></div>
+    </div>
+    <div class="body">
+      <div class="lbl">Lance atual</div>
+      <div class="price" id="price">R$ 0,00</div>
+      <div class="inc" id="inc"></div>
+      <div class="tm"><b id="time">00:15</b><div><i id="tbar" style="width:100%"></i></div></div>
+      <div class="act"><button id="bid" type="button">DAR LANCE</button><div class="cost">R$ 1,00<small>por lance</small></div></div>
+      <div class="stamp" id="stamp">ARREMATADO<small id="stampv">por R$ 80,00</small></div>
+    </div>
+    <div class="list"><div class="lbl">Últimos lances</div><div id="rows"></div></div>
+    <div class="over" id="over">
+      <h3>A conta do leilão</h3>
+      <div class="eq" id="e1"></div>
+      <div class="eq" id="e2"></div>
+      <div class="lbl">o site recebeu</div>
+      <div class="tot" id="tot"></div>
+      <div class="lbl" id="e3" style="text-align:center"></div>
+      <div class="coins" id="coins"></div>
+      <div class="tip" id="tip"></div>
+      <button id="again" type="button">Jogar de novo</button>
+    </div>
+  </div></div>
+</div></div>
+
+<section id="como"><div class="w">
+  <h2>Parece leilão. É uma máquina de cobrar lances.</h2>
+  <div class="steps">
+    <div><b>R$ 1,00</b><p>é o preço de cada clique em "dar lance". Você paga mesmo se perder.</p></div>
+    <div><b>+R$ 0,01</b><p>é quanto o preço do produto sobe a cada lance. Por isso ele parece barato.</p></div>
+    <div><b>15 s</b><p>o relógio volta ao início a cada lance. Sempre dá tempo de alguém cobrir.</p></div>
+    <div><b>Robôs</b><p>em sites desonestos, contas automáticas dão lances para manter o preço subindo.</p></div>
+  </div>
+</div></section>
+
+<section id="conta" class="math"><div class="w">
+  <h2>Um videogame "por R$ 80" rende R$ 8.080 ao site.</h2>
+  <div class="bars">
+    <div><span>Valor do produto</span><i style="width:49%"></i>R$ 4.000</div>
+    <div><span>Lances pagos (8.000 × R$ 1)</span><i class="r" style="width:99%"></i>R$ 8.000</div>
+    <div><span>Preço final pago</span><i style="width:1%"></i>R$ 80</div>
+  </div>
+  <p>Cada centavo do preço final equivale a um lance de R$ 1,00. Multiplique o preço final por 100 e você tem quanto a plateia pagou.</p>
+</div></section>
+
+<footer><div class="w">Centavão é uma marca fictícia. Simulação educativa: nenhum valor é cobrado e todos os participantes são simulados.</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const brl=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const people=['Rafa_2k','MaxPlay','Duda_10','Kaio.TT','Lu_Gamer','Biel.77'];
+const T=15;
+let s;
+function init(){
+  const start=Math.floor(7000+Math.random()*800);
+  s={cents:start,start,mine:0,left:T,last:null,hist:[],cap:7990+Math.floor(Math.random()*60),bots:new Set(),done:false,next:2+Math.random()*4};
+  for(let i=0;i<4;i++)addBid(people[i%people.length],false);
+  $('scr').classList.remove('ended');$('over').classList.remove('on');$('bid').disabled=false;$('bid').textContent='DAR LANCE';
+  draw();
+}
+function addBid(who,me){
+  s.cents++;s.left=T;s.last=who;
+  s.hist.unshift({who,me,v:s.cents/100});s.hist.length=Math.min(s.hist.length,5);
+  if(me){s.mine++;}
+  $('inc').textContent='+R$ 0,01';setTimeout(()=>$('inc').textContent='',600);
+}
+function draw(){
+  $('price').textContent=brl(s.cents/100);
+  $('time').textContent='00:'+String(Math.ceil(s.left)).padStart(2,'0');
+  $('tbar').style.width=(s.left/T*100)+'%';
+  $('spent').textContent='R$ '+s.mine;
+  $('pill').classList.toggle('bad',s.mine>0);
+  $('rows').innerHTML=s.hist.map(h=>{
+    const bot=s.done&&s.bots.has(h.who);
+    const n=h.me?'Você':bot?'ROBÔ':h.who;
+    return `<div class="row${h.me?' me':''}${bot?' bot':''}"><em>${bot?'⚙':n[0]}</em><span>${n}</span><span>${brl(h.v)}</span></div>`}).join('');
+}
+function botTurn(){
+  // bots react to the user's bids late in the countdown, until the cap is reached
+  const pool=people.filter(p=>p!==s.last);
+  const who=pool[Math.floor(Math.random()*pool.length)];
+  if(s.last==='Você'||Math.random()<.5){s.bots.add(who)}
+  addBid(who,false);
+  s.next=1+Math.random()*(s.last==='Você'?3:9);
+}
+function end(){
+  s.done=true;$('bid').disabled=true;$('bid').textContent='ENCERRADO';
+  const final=s.cents/100,win=s.last==='Você';
+  $('stampv').textContent='por '+brl(final);
+  $('scr').classList.add('ended');draw();
+  setTimeout(()=>{
+    const bids=s.cents;
+    $('e1').textContent=bids.toLocaleString('pt-BR')+' lances × R$ 1,00 = '+brl(bids);
+    $('e2').textContent='quem ganhou pagou + '+brl(final);
+    $('tot').textContent=brl(bids+final);
+    $('e3').textContent='o videogame vale R$ 4.000,00';
+    $('coins').innerHTML=Array.from({length:40},(_,i)=>`<i style="animation-delay:${i*25}ms"></i>`).join('');
+    $('tip').textContent=win
+      ?`Você levou por ${brl(final)} + R$ ${s.mine} em lances. A plateia inteira pagou o resto.`
+      :`Você gastou R$ ${s.mine} e não levou nada. ${s.bots.size} dos participantes eram robôs.`;
+    $('over').classList.add('on');
+  },1800);
+}
+$('bid').addEventListener('click',()=>{if(s.done)return;addBid('Você',true);draw()});
+$('again').addEventListener('click',init);
+let prev=performance.now();
+setInterval(()=>{
+  const now=performance.now(),dt=(now-prev)/1000;prev=now;
+  if(s.done)return;
+  s.left-=dt;
+  if(s.cents<s.cap&&s.left<T-s.next&&s.left<12)botTurn();
+  if(s.left<=0){s.left=0;draw();end();return}
+  draw();
+},250);
+const c=new Date();$('clock').textContent=String(c.getHours()).padStart(2,'0')+':'+String(c.getMinutes()).padStart(2,'0');
+init();
+}
+</script>
+</body>
+</html>
