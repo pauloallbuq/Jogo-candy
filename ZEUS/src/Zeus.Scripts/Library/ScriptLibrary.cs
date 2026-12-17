@@ -126,6 +126,7 @@ public sealed class ScriptLibrary
     /// <summary>Saves a new version if the content changed. Returns the current version number.</summary>
     public int SaveVersion(string id, string content, string note = "Salvo no editor")
     {
+        content = content.Replace("\r\n", "\n");   // the Windows editor yields CRLF; versions are stored with LF
         lock (_gate)
         {
             var e = Get(id) ?? throw new KeyNotFoundException(id);

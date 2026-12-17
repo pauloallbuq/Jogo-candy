@@ -2,6 +2,7 @@ name: ZEUS installer
 on:
   workflow_dispatch:
   push:
+    branches: ['**']
     tags: ['zeus-v*']
     paths: ['ZEUS/installer/**', '.github/workflows/zeus-release.yml']
 jobs:
