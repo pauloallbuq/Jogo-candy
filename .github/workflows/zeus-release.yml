@@ -4,7 +4,7 @@ on:
   push:
     branches: ['**']
     tags: ['zeus-v*']
-    paths: ['ZEUS/installer/**', '.github/workflows/zeus-release.yml']
+    paths: ['ZEUS/installer/**', 'ZEUS/Directory.Build.props', '.github/workflows/zeus-release.yml']
 jobs:
   installer:
     runs-on: windows-latest
@@ -22,7 +22,22 @@ jobs:
       - name: Build installer
         shell: pwsh
         run: ./installer/build.ps1
+      - name: Smoke test (app starts and exits cleanly)
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath artifacts\publish\ZEUS.exe -ArgumentList '--smoke-test' -PassThru
+          if (-not $p.WaitForExit(60000)) { $p.Kill(); throw "ZEUS não encerrou em 60 s" }
+          Get-Content (Join-Path $env:APPDATA 'ZEUS\logs\smoke-test.txt')
+          if ($p.ExitCode -ne 0) { throw "Exit code $($p.ExitCode)" }
+      - name: Portable zip
+        shell: pwsh
+        run: |
+          $v = ([xml](Get-Content Directory.Build.props)).Project.PropertyGroup.Version
+          Get-ChildItem artifacts\publish\*.pdb | Remove-Item
+          Compress-Archive -Path artifacts\publish\* -DestinationPath "artifacts\ZEUS-$v-portable-win-x64.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: ZEUS-installer
-          path: ZEUS/artifacts/ZEUS-Setup-*.exe
+          path: |
+            ZEUS/artifacts/ZEUS-Setup-*.exe
+            ZEUS/artifacts/ZEUS-*-portable-win-x64.zip

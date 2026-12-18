@@ -116,7 +116,14 @@ public partial class App : Application
 
     protected override void OnExit(ExitEventArgs e)
     {
-        try { Runtime?.DisposeAsync().AsTask().GetAwaiter().GetResult(); }
+        // Disposed on the thread pool: blocking the UI thread on async continuations that need it would deadlock
+        // and leave ZEUS.exe running invisibly after the window closes.
+        try
+        {
+            var rt = Runtime;
+            if (rt is not null && !Task.Run(() => rt.DisposeAsync().AsTask()).Wait(TimeSpan.FromSeconds(5)))
+                WriteCrashFile(new TimeoutException("Encerramento dos módulos passou de 5 s; saindo mesmo assim."));
+        }
         catch (Exception ex) { WriteCrashFile(ex); }
         if (_ownsMutex) _singleInstance?.ReleaseMutex();
         base.OnExit(e);

@@ -1,6 +1,6 @@
 ; ZEUS installer (Inno Setup 6). Build with installer\build.ps1, which publishes the app first.
 #ifndef AppVersion
-  #define AppVersion "0.9.0"
+  #define AppVersion "0.9.1"
 #endif
 #ifndef PublishDir
   #define PublishDir "..\artifacts\publish"

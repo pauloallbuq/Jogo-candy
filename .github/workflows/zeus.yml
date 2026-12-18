@@ -23,11 +23,11 @@ jobs:
         run: |
           dotnet publish src/Zeus.Desktop -c Release -r win-x64 --self-contained true -o pub
           $p = Start-Process -FilePath pub\ZEUS.exe -ArgumentList '--smoke-test' -PassThru
-          if (-not $p.WaitForExit(90000)) { $p.Kill(); Write-Host "TIMEOUT: app did not finish in 90 s" }
+          if (-not $p.WaitForExit(90000)) { $p.Kill(); Write-Host "TIMEOUT: app did not finish in 90 s"; $timeout = $true }
           Write-Host "Exit code: $($p.ExitCode)"
           $logs = Join-Path $env:APPDATA 'ZEUS\logs'
           Get-ChildItem $logs -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "===== $($_.Name)"; Get-Content $_.FullName -Tail 80 }
           $tmp = Join-Path $env:TEMP 'startup-error.txt'; if (Test-Path $tmp) { Get-Content $tmp }
           Get-WinEvent -FilterHashtable @{LogName='Application'; StartTime=(Get-Date).AddMinutes(-5)} -ErrorAction SilentlyContinue |
             Where-Object { $_.ProviderName -in '.NET Runtime','Application Error' } | ForEach-Object { Write-Host $_.Message }
-          if ($p.ExitCode -ne 0) { exit 1 }
+          if ($timeout -or $p.ExitCode -ne 0) { exit 1 }
