@@ -12,9 +12,9 @@ if (-not $SkipTests) {
   dotnet test -c Release
   if ($LASTEXITCODE -ne 0) { throw "Testes falharam." }
 }
-dotnet publish src/Zeus.Desktop -c Release -r win-x64 --self-contained true -p:Version=$Version -o $publish
+dotnet publish src/Zeus.Desktop -c Release -r win-x64 -p:Version=$Version -o $publish
 if ($LASTEXITCODE -ne 0) { throw "Publish falhou." }
-foreach ($f in "ZEUS.exe", "Zeus.ScriptHost.exe", "Nefarius.ViGEm.Client.dll") {
+foreach ($f in "ZEUS.exe") {
   if (-not (Test-Path (Join-Path $publish $f))) { throw "Faltando no publish: $f" }
 }
 

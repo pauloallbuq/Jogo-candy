@@ -11,6 +11,7 @@ using Zeus.Profiles;
 using Zeus.Input;
 using Zeus.KeyboardMouse;
 using Zeus.Scripts;
+using Zeus.Scripts.Sandbox;
 using Zeus.Sensitivity;
 
 namespace Zeus.Desktop.Services;
@@ -27,7 +28,7 @@ public sealed class ZeusRuntime : IAsyncDisposable
     public ModuleHost Modules { get; }
     public InputEngine Input { get; } = new();
     public DeviceManager DeviceManager { get; }
-    public ScriptStudio Scripts { get; } = new();
+    public ScriptStudio Scripts { get; } = new(new SandboxOptions { SelfHostArgument = ScriptHostEntry.Argument });
     public SensitivityEngine Sensitivity { get; } = new();
     public KbmEngine Kbm { get; }
     public CalibrationEngine Calibration { get; }

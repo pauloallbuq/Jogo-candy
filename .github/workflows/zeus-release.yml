@@ -33,8 +33,7 @@ jobs:
         shell: pwsh
         run: |
           $v = ([xml](Get-Content Directory.Build.props)).Project.PropertyGroup.Version
-          Get-ChildItem artifacts\publish\*.pdb | Remove-Item
-          Compress-Archive -Path artifacts\publish\* -DestinationPath "artifacts\ZEUS-$v-portable-win-x64.zip"
+          Compress-Archive -Path artifacts\publish\ZEUS.exe -DestinationPath "artifacts\ZEUS-$v-portable-win-x64.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: ZEUS-installer

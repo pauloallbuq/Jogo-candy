@@ -8,6 +8,16 @@
     <AssemblyName>ZEUS</AssemblyName>
     <RootNamespace>Zeus.Desktop</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Program.Main also serves as the sandbox host (ZEUS.exe with the script-host argument), so one executable is enough. -->
+    <StartupObject>Zeus.Desktop.Program</StartupObject>
+  </PropertyGroup>
+  <!-- dotnet publish -r win-x64: one self-contained ZEUS.exe (runtime, WPF and native libraries inside). -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' != ''">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Zeus.Core\Zeus.Core.csproj" />
@@ -21,8 +31,6 @@
     <ProjectReference Include="..\Zeus.Profiles\Zeus.Profiles.csproj" />
     <ProjectReference Include="..\Zeus.GamePacks\Zeus.GamePacks.csproj" />
     <ProjectReference Include="..\Zeus.Monitor\Zeus.Monitor.csproj" />
-    <!-- The sandbox child process; referenced so Zeus.ScriptHost(.exe) is deployed next to ZEUS.exe. -->
-    <ProjectReference Include="..\Zeus.ScriptHost\Zeus.ScriptHost.csproj" />
   </ItemGroup>
   <ItemGroup>
     <!-- Code editor control (MIT): syntax highlighting, line numbers, undo history, completion window. -->

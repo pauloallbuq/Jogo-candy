@@ -21,7 +21,7 @@ jobs:
       - name: Smoke test (published app starts on Windows)
         shell: pwsh
         run: |
-          dotnet publish src/Zeus.Desktop -c Release -r win-x64 --self-contained true -o pub
+          dotnet publish src/Zeus.Desktop -c Release -r win-x64 -o pub
           $p = Start-Process -FilePath pub\ZEUS.exe -ArgumentList '--smoke-test' -PassThru
           if (-not $p.WaitForExit(90000)) { $p.Kill(); Write-Host "TIMEOUT: app did not finish in 90 s"; $timeout = $true }
           Write-Host "Exit code: $($p.ExitCode)"

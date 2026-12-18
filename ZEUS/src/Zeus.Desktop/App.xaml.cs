@@ -58,10 +58,18 @@ public partial class App : Application
             if (smoke)
             {
                 // CI check: the real app started, the window opened, every module reports its state.
+                // Also runs the script sandbox, which re-launches this executable as its child host.
+                var sandbox = await Runtime.Scripts.Sandbox.RunAsync(new Zeus.Scripts.Sandbox.SandboxRequest
+                {
+                    Module = new Zeus.Scripts.IR.IrModule { Name = "smoke" },
+                    Frames = [new(), new(), new()],
+                });
                 var report = string.Join(Environment.NewLine, Runtime.Modules.GetStatuses()
-                    .Select(m => $"{m.Id}\t{m.State}\t{m.LastError}"));
+                    .Select(m => $"{m.Id}\t{m.State}\t{m.LastError}"))
+                    + $"{Environment.NewLine}sandbox\t{sandbox.Status}\t{sandbox.Message} {sandbox.Stderr}";
                 File.WriteAllText(Path.Combine(Runtime.Paths.Logs, "smoke-test.txt"), report);
-                bool ok = Runtime.Modules.GetStatuses().All(m => m.State == Zeus.Core.Modules.ModuleState.Running);
+                bool ok = Runtime.Modules.GetStatuses().All(m => m.State == Zeus.Core.Modules.ModuleState.Running)
+                          && sandbox.Status == Zeus.Scripts.Sandbox.SandboxStatus.Ok && sandbox.Response?.Outputs.Count == 3;
                 Shutdown(ok ? 0 : 2);
             }
         }

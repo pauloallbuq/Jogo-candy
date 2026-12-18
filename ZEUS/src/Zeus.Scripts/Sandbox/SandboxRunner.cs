@@ -16,6 +16,11 @@ public sealed class SandboxOptions
     public int MemoryLimitMb { get; init; } = 128;
     /// <summary>Directory containing Zeus.ScriptHost; defaults to the application directory.</summary>
     public string? HostDirectory { get; init; }
+    /// <summary>
+    /// When Zeus.ScriptHost is not next to the app, run the current executable with this argument instead
+    /// (the single-file ZEUS.exe hosts the sandbox itself with <see cref="ScriptHostEntry.Argument"/>).
+    /// </summary>
+    public string? SelfHostArgument { get; init; }
 }
 
 /// <summary>
@@ -33,7 +38,8 @@ public sealed class SandboxRunner(SandboxOptions? options = null)
     {
         var dir = _opt.HostDirectory ?? AppContext.BaseDirectory;
         var exe = Path.Combine(dir, OperatingSystem.IsWindows() ? "Zeus.ScriptHost.exe" : "Zeus.ScriptHost");
-        return File.Exists(exe) ? exe : null;
+        if (File.Exists(exe)) return exe;
+        return _opt.SelfHostArgument is not null && Environment.ProcessPath is { } self && File.Exists(self) ? self : null;
     }
 
     public async Task<SandboxResult> RunAsync(SandboxRequest request, CancellationToken ct = default)
@@ -44,6 +50,7 @@ public sealed class SandboxRunner(SandboxOptions? options = null)
         var workDir = Directory.CreateTempSubdirectory("zeus-sandbox-").FullName;
         var psi = new ProcessStartInfo(host)
         {
+            Arguments = Path.GetFileNameWithoutExtension(host).Equals("Zeus.ScriptHost", StringComparison.OrdinalIgnoreCase) ? "" : _opt.SelfHostArgument ?? "",
             RedirectStandardInput = true, RedirectStandardOutput = true, RedirectStandardError = true,
             UseShellExecute = false, CreateNoWindow = true, WorkingDirectory = workDir,
         };
@@ -57,6 +64,9 @@ public sealed class SandboxRunner(SandboxOptions? options = null)
         psi.Environment["DOTNET_GCHeapHardLimit"] = ((long)_opt.MemoryLimitMb * 1024 * 1024).ToString("X");
         psi.Environment["DOTNET_gcServer"] = "0";
         psi.Environment["DOTNET_CLI_TELEMETRY_OPTOUT"] = "1";
+        // A single-file host extracts its native libraries under TEMP: keep using the app's cache, not the sandbox folder.
+        psi.Environment["DOTNET_BUNDLE_EXTRACT_BASE_DIR"] = Environment.GetEnvironmentVariable("DOTNET_BUNDLE_EXTRACT_BASE_DIR")
+                                                          ?? Path.Combine(Path.GetTempPath(), ".net");
 
         var sw = Stopwatch.StartNew();
         using var proc = new Process { StartInfo = psi };
