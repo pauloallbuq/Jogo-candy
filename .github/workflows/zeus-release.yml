@@ -4,7 +4,7 @@ on:
   push:
     branches: ['**']
     tags: ['zeus-v*']
-    paths: ['ZEUS/installer/**', 'ZEUS/Directory.Build.props', '.github/workflows/zeus-release.yml']
+    paths: ['ZEUS/installer/**', 'ZEUS/src/**', 'ZEUS/tests/**', 'ZEUS/Directory.Build.props', '.github/workflows/zeus-release.yml']
 jobs:
   installer:
     runs-on: windows-latest

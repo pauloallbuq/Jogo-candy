@@ -65,9 +65,14 @@ public class ScriptSandboxTests
     public async Task Timeout_kills_the_process()
     {
         var runner = new SandboxRunner(new SandboxOptions { Timeout = TimeSpan.FromMilliseconds(800) });
-        // 10 M steps per tick × 100 000 ticks: never finishes within the timeout.
-        var r = await runner.RunAsync(Request(Module([new IrLoop(new IrConst(1), [new IrAssign("x", null, "+=", new IrConst(1))], [], false)],
-            new IrVariable("x", 1, [0], false, false)), 100_000, maxSteps: 10_000_000));
+        // Each tick runs a 200 000-iteration loop (well under the 10 M step budget) and there are 100 000 ticks:
+        // the run can only end by the timeout, however fast the machine is.
+        var main = new List<IrStmt>
+        {
+            new IrAssign("x", null, "=", new IrConst(0)),
+            new IrLoop(new IrBinary("<", new IrVar("x"), new IrConst(200_000)), [new IrAssign("x", null, "+=", new IrConst(1))], [], false),
+        };
+        var r = await runner.RunAsync(Request(Module(main, new IrVariable("x", 1, [0], false, false)), 100_000, maxSteps: 10_000_000));
         Assert.Equal(SandboxStatus.Timeout, r.Status);
         Assert.InRange(r.ElapsedMs, 700, 10_000);
     }
