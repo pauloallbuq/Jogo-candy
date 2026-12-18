@@ -1,3 +1,4 @@
+using System.IO;
 using System.Windows;
 using System.Windows.Threading;
 using Zeus.Core.Configuration;
@@ -9,36 +10,99 @@ public partial class App : Application
 {
     public static ZeusRuntime Runtime { get; private set; } = null!;
     private static Mutex? _singleInstance;
+    private static bool _ownsMutex;
 
     protected override async void OnStartup(StartupEventArgs e)
     {
-        _singleInstance = new Mutex(true, @"Local\ZEUS.SingleInstance", out bool created);
-        if (!created)
+        // Registered first: any failure from here on is reported, never a silent exit.
+        DispatcherUnhandledException += (_, a) =>
         {
-            MessageBox.Show("ZEUS já está em execução.", "ZEUS");
-            Shutdown();
-            return;
+            Log("Unhandled UI exception.", a.Exception);
+            a.Handled = true;
+            if (Runtime is null) Fatal(a.Exception);
+        };
+        AppDomain.CurrentDomain.UnhandledException += (_, a) =>
+        {
+            Log("Unhandled exception.", a.ExceptionObject as Exception);
+            if (a.IsTerminating) WriteCrashFile(a.ExceptionObject as Exception);
+        };
+        TaskScheduler.UnobservedTaskException += (_, a) => { Log("Unobserved task exception.", a.Exception); a.SetObserved(); };
+
+        bool smoke = e.Args.Contains("--smoke-test");
+        try
+        {
+            _singleInstance = new Mutex(true, @"Local\ZEUS.SingleInstance", out bool created);
+            _ownsMutex = created;
+            if (!created && !smoke)
+            {
+                MessageBox.Show("ZEUS já está em execução (veja a bandeja/barra de tarefas ou o Gerenciador de Tarefas).", "ZEUS");
+                Shutdown();
+                return;
+            }
+
+            base.OnStartup(e);
+            Runtime = new ZeusRuntime();
+            var log = Runtime.Logger.For("ZEUS");
+            log.Info($"ZEUS {typeof(App).Assembly.GetName().Version} starting. Data: {Runtime.Paths.Root}");
+
+            Strings.Language = Runtime.Settings.Current.Language;
+            ApplyTheme(Runtime.Settings.Current.Theme);
+
+            var window = new MainWindow();
+            if (!smoke && (e.Args.Contains("--minimized") || Runtime.Settings.Current.StartMinimized))
+                window.WindowState = WindowState.Minimized;
+            window.Show();
+
+            await Runtime.StartAsync();
+
+            if (smoke)
+            {
+                // CI check: the real app started, the window opened, every module reports its state.
+                var report = string.Join(Environment.NewLine, Runtime.Modules.GetStatuses()
+                    .Select(m => $"{m.Id}\t{m.State}\t{m.LastError}"));
+                File.WriteAllText(Path.Combine(Runtime.Paths.Logs, "smoke-test.txt"), report);
+                bool ok = Runtime.Modules.GetStatuses().All(m => m.State == Zeus.Core.Modules.ModuleState.Running);
+                Shutdown(ok ? 0 : 2);
+            }
         }
+        catch (Exception ex)
+        {
+            Log("Startup failed.", ex);
+            if (smoke) { WriteCrashFile(ex); Shutdown(1); }
+            else Fatal(ex);
+        }
+    }
 
-        base.OnStartup(e);
-        Runtime = new ZeusRuntime();
-        var log = Runtime.Logger.For("ZEUS");
-        log.Info($"ZEUS {typeof(App).Assembly.GetName().Version} starting. Data: {Runtime.Paths.Root}");
+    private static void Log(string message, Exception? ex)
+    {
+        try { Runtime?.Logger.For("ZEUS").Error(message, ex); } catch { /* logging must never throw here */ }
+    }
 
-        // Crash recovery: every unhandled exception is logged; UI exceptions are contained when possible.
-        DispatcherUnhandledException += (_, a) => { log.Error("Unhandled UI exception.", a.Exception); a.Handled = true; };
-        AppDomain.CurrentDomain.UnhandledException += (_, a) => log.Error("Unhandled exception.", a.ExceptionObject as Exception);
-        TaskScheduler.UnobservedTaskException += (_, a) => { log.Error("Unobserved task exception.", a.Exception); a.SetObserved(); };
+    /// <summary>Writes the error next to the logs (or in %TEMP%) and returns the file path.</summary>
+    private static string WriteCrashFile(Exception? ex)
+    {
+        string text = $"{DateTime.Now:O}{Environment.NewLine}ZEUS {typeof(App).Assembly.GetName().Version}{Environment.NewLine}" +
+                      $"{Environment.OSVersion} / .NET {Environment.Version}{Environment.NewLine}{ex}";
+        foreach (var dir in new[] { Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "ZEUS", "logs"), Path.GetTempPath() })
+        {
+            try
+            {
+                Directory.CreateDirectory(dir);
+                var file = Path.Combine(dir, "startup-error.txt");
+                File.WriteAllText(file, text);
+                return file;
+            }
+            catch (Exception) { /* try the next location */ }
+        }
+        return "(não foi possível gravar o arquivo)";
+    }
 
-        Strings.Language = Runtime.Settings.Current.Language;
-        ApplyTheme(Runtime.Settings.Current.Theme);
-
-        var window = new MainWindow();
-        if (e.Args.Contains("--minimized") || Runtime.Settings.Current.StartMinimized)
-            window.WindowState = WindowState.Minimized;
-        window.Show();
-
-        await Runtime.StartAsync();
+    private void Fatal(Exception ex)
+    {
+        var file = WriteCrashFile(ex);
+        MessageBox.Show($"O ZEUS não conseguiu iniciar.\n\n{ex.GetType().Name}: {ex.Message}\n\nDetalhes salvos em:\n{file}",
+                        "ZEUS — erro ao iniciar", MessageBoxButton.OK, MessageBoxImage.Error);
+        Shutdown(1);
     }
 
     public static void ApplyTheme(AppTheme theme)
@@ -52,8 +116,9 @@ public partial class App : Application
 
     protected override void OnExit(ExitEventArgs e)
     {
-        Runtime?.DisposeAsync().AsTask().GetAwaiter().GetResult();
-        _singleInstance?.ReleaseMutex();
+        try { Runtime?.DisposeAsync().AsTask().GetAwaiter().GetResult(); }
+        catch (Exception ex) { WriteCrashFile(ex); }
+        if (_ownsMutex) _singleInstance?.ReleaseMutex();
         base.OnExit(e);
     }
 }
