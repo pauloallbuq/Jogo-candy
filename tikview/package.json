@@ -1,0 +1,22 @@
+{
+  "name": "tikview",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev -w @tikview/api",
+    "dev:web": "npm run dev -w @tikview/web",
+    "build": "npm run build -w @tikview/shared && npm run build -w @tikview/api && npm run build -w @tikview/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "db:generate": "npm run db:generate -w @tikview/api",
+    "db:migrate": "npm run db:migrate -w @tikview/api",
+    "db:seed": "npm run db:seed -w @tikview/api"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
