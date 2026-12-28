@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101417">
+<title>Sessão Livre</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="./">Sessão Livre</a>
+  <form id="busca" role="search">
+    <input id="q" type="search" placeholder="Buscar filme" aria-label="Buscar filme" autocomplete="off" enterkeyhint="search">
+  </form>
+</header>
+<nav id="classes" aria-label="Classes de filmes"></nav>
+<main>
+  <section id="carrossel" aria-label="Lançamentos">
+    <div id="slides"></div>
+    <button class="seta ant" type="button" aria-label="Anterior">‹</button>
+    <button class="seta prox" type="button" aria-label="Próximo">›</button>
+  </section>
+  <div id="conteudo" aria-live="polite"></div>
+</main>
+<footer>Filmes em domínio público ou Creative Commons, do Internet Archive.</footer>
+<dialog id="player" aria-labelledby="titulo">
+  <div class="barra"><h2 id="titulo"></h2><button id="fechar" type="button">Fechar</button></div>
+  <video id="video" controls playsinline></video>
+  <p id="aviso" role="status"></p>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
