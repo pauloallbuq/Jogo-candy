@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Pagamento da casa</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#8fd0ee,#0f2836);--ink:light-dark(#10242f,#eef6fa);--wall:light-dark(#fff,#1b3a4a);--line:light-dark(#54788a,#6f97aa);--brick:#b23a22;--roof:light-dark(#7c2415,#8e2d1b);--sun:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.45 Outfit,system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:28px 16px 40px;display:grid;gap:24px}
+h1{font-size:32px;line-height:1.05;margin:0 0 18px}
+dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+dt{font-weight:600}dd{margin:0;font-weight:700;font-size:clamp(28px,8vw,44px);line-height:1.1;white-space:nowrap}
+p{margin:14px 0 0}
+#msg{min-height:44px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-top:6px}
+#undo{min-height:44px;padding:0 16px;border:0;border-radius:8px;background:var(--sun);color:#10242f;font:600 16px Outfit,system-ui,sans-serif;cursor:pointer}
+[hidden]{display:none!important}
+.roof{height:clamp(80px,20vw,120px);background:var(--roof);clip-path:polygon(50% 0,100% 100%,0 100%);display:grid;place-items:end center;color:#fff;font-weight:700;font-size:26px;padding-bottom:10px}
+#grid{margin:0 4%;padding:8px;background:var(--wall);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+#grid button{height:70px;border:2px solid var(--line);border-radius:5px;background:transparent;color:inherit;font:700 20px/1.1 Outfit,system-ui,sans-serif;cursor:pointer;padding:0}
+#grid small{display:block;line-height:1.1;font-size:13px;font-weight:400;margin-top:3px}
+#grid button[aria-pressed=true]{background:var(--brick);border-color:var(--brick);color:#fff}
+#grid button:disabled{opacity:.6;cursor:default}
+dialog{width:min(360px,calc(100vw - 32px));border:0;border-radius:12px;padding:22px;background:var(--wall);color:var(--ink)}
+dialog::backdrop{background:#0009}
+h2{font-size:24px;line-height:1.1;margin:0 0 16px}
+label{display:block;font-weight:600;margin-bottom:6px}
+#day,#pass{width:100%;min-height:48px;padding:0 12px;border:2px solid var(--line);border-radius:8px;background:transparent;color:inherit;font:16px Outfit,system-ui,sans-serif}
+#err,#perr{color:light-dark(#a3200d,#ffb3a3);margin:8px 0 0}
+.acts{display:grid;gap:10px;margin-top:18px}
+.acts button{min-height:48px;border:2px solid var(--line);border-radius:8px;background:transparent;color:inherit;font:600 16px Outfit,system-ui,sans-serif;cursor:pointer}
+.acts #ok,.acts #enter{background:var(--brick);border-color:var(--brick);color:#fff}
+button:focus-visible,#day:focus-visible,#pass:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px #10242f}
+@media(min-width:680px){main{grid-template-columns:2fr 3fr;gap:36px;align-items:center;min-height:100vh}dl{grid-template-columns:1fr;gap:18px}}
+</style></head><body><main>
+<section><h1>Pagamento da casa</h1>
+<dl><div><dt>Já paguei</dt><dd id="paid">–</dd></div><div><dt>Falta pagar</dt><dd id="left">–</dd></div></dl>
+<p id="count">35 parcelas de R$ 600</p>
+<div id="msg"><span id="status" role="status">Carregando…</span><button id="undo" hidden>Desfazer</button></div></section>
+<section aria-label="Parcelas"><div class="roof" id="pct"></div><div id="grid"></div></section>
+</main>
+<dialog id="dlg" aria-labelledby="ttl"><form id="form" novalidate><h2 id="ttl"></h2>
+<label for="day">Dia em que paguei</label><input type="date" id="day"><p id="err" role="alert" hidden></p>
+<div class="acts"><button id="ok">Marcar como paga</button><button type="button" id="off">Desmarcar parcela</button><button type="button" id="no">Cancelar</button></div></form></dialog>
+<dialog id="login" aria-labelledby="lt"><form id="lf"><h2 id="lt">Pagamento da casa</h2>
+<label for="pass">Senha</label><input type="password" id="pass" autocomplete="current-password" required><p id="perr" role="alert" hidden></p>
+<div class="acts"><button id="enter">Entrar</button></div></form></dialog>
+<script>{
+const N=35,V=600,$=i=>document.getElementById(i),brl=n=>'R$ '+n.toLocaleString('pt-BR');
+const st={},busy=new Set();let ready=false,last=null;
+const say=(t,u)=>{$('status').textContent=t;$('undo').hidden=!u;if(!u)last=null};
+$('grid').innerHTML=Array.from({length:N},(_,i)=>`<button id="p${i+1}" disabled aria-pressed="false">${i+1}<small></small></button>`).join('');
+const today=()=>{const d=new Date(),z=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`};
+function draw(){
+  let k=0;
+  for(let i=1;i<=N;i++){const b=$('p'+i),s=st[i],on=s?.pago===true;if(on)k++;
+    b.disabled=!ready||busy.has(i);b.setAttribute('aria-pressed',on);
+    const d=on&&/^\d{4}-\d\d-\d\d$/.test(s.em)?s.em:'';
+    b.lastChild.textContent=on?(d?d.slice(8)+'/'+d.slice(5,7)+' '+d.slice(0,4):'paga'):'';
+    b.setAttribute('aria-label',`Parcela ${i}, ${on?'paga'+(d?' em '+d.split('-').reverse().join('/'):''):'em aberto'}`)}
+  if(!ready)return;
+  $('paid').textContent=brl(k*V);$('left').textContent=brl((N-k)*V);
+  $('count').textContent=k===N?'Casa quitada! Todas as 35 parcelas pagas.':`${k} de ${N} parcelas pagas, faltam ${N-k}. Total: ${brl(N*V)}`;
+  $('pct').textContent=Math.floor(k/N*100)+'%';
+}
+// As marcações ficam no banco do Cloudflare (veja _worker.js).
+async function api(path,method='GET',body){
+  const r=await fetch('/api/'+path,{method,headers:body?{'Content-Type':'application/json'}:{},body:body&&JSON.stringify(body)});
+  const d=await r.json().catch(()=>null);
+  if(!r.ok||!d)throw Object.assign(new Error(d?.erro||'Não consegui falar com o banco. Reabra a página.'),{status:r.status});
+  return d;
+}
+function login(){if(!$('login').open){$('perr').hidden=true;$('login').showModal()}}
+$('login').addEventListener('cancel',e=>e.preventDefault());
+let writes=0;
+const put=async(i,v)=>{writes++;try{await api('parcelas/'+i,'PUT',v)}catch(e){if(e.status===401)login();throw e}finally{writes++}};
+// Leva para o banco o que foi marcado na versão antiga, neste mesmo endereço e navegador.
+async function importOld(){
+  let old={};try{old=JSON.parse(localStorage.getItem('pagamento-casa')||'{}')}catch(e){}
+  const l=Object.entries(old).filter(([i,v])=>+i>=1&&+i<=N&&v?.pago===true);
+  for(const[i,v]of l)await put(i,{pago:true,em:v.em||today()});
+  return l.length>0;
+}
+async function load(){
+  const w=writes;
+  try{
+    let rows=await api('parcelas');
+    if(!ready&&!rows.length&&await importOld())rows=await api('parcelas');
+    else if(w!==writes)return;
+    const got={};rows.forEach(r=>got[r.n]=r);
+    for(let i=1;i<=N;i++)if(!busy.has(i))st[i]=got[i];
+    if(!ready){ready=true;say('Toque na parcela para marcar ou mudar a data.')}
+    draw();
+  }catch(e){if(e.status===401)login();else if(!ready)say(e.status?e.message:'Sem conexão. Confira a internet e reabra a página.')}
+}
+$('lf').addEventListener('submit',async e=>{e.preventDefault();$('enter').disabled=true;$('perr').hidden=true;
+  try{await api('entrar','POST',{senha:$('pass').value});$('pass').value='';$('login').close();await load()}
+  catch(x){$('perr').textContent=x.status?x.message:'Sem conexão. Tente de novo.';$('perr').hidden=false}
+  $('enter').disabled=false});
+async function save(i,val,undoing){
+  if(!ready||busy.has(i))return;
+  const old=st[i]||{pago:false,em:''};
+  busy.add(i);st[i]=val;say('Salvando…');draw();
+  try{await put(i,val);
+    if(undoing)say('Desfeito e salvo.');
+    else{say(`Parcela ${i} ${val.pago?'paga em '+val.em.split('-').reverse().join('/'):'desmarcada'}. Salvo.`,true);last={i,old}}
+  }catch(e){st[i]=old;say(`Não consegui salvar a parcela ${i}. Tente de novo.`)}
+  busy.delete(i);draw();
+}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.id.slice(1);
+  open(i)});
+let cur=0;
+function open(i){
+  const on=st[i]?.pago===true;cur=i;
+  $('ttl').textContent='Parcela '+i;$('day').max=today();$('day').value=on?st[i].em||'':today();
+  $('ok').textContent=on?'Salvar data':'Marcar como paga';$('off').hidden=!on;$('err').hidden=true;
+  $('dlg').showModal();
+}
+$('form').addEventListener('submit',e=>{e.preventDefault();
+  const d=$('day').value,bad=!d?'Escolha o dia do pagamento.':d>today()?'Essa data ainda não chegou.':d<'2000-01-01'?'Confira o ano da data.':'';
+  $('err').textContent=bad;$('err').hidden=!bad;if(bad)return;
+  $('dlg').close();
+  if(st[cur]?.pago!==true||st[cur].em!==d)save(cur,{pago:true,em:d})});
+$('off').addEventListener('click',()=>{$('dlg').close();save(cur,{pago:false,em:''})});
+$('no').addEventListener('click',()=>$('dlg').close());
+$('undo').addEventListener('click',()=>{if(last){const l=last;save(l.i,l.old,true)}});
+draw();
+load();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+}</script></body></html>
